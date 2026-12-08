@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 7,
+  "published": true,
+  "related": [
+    "python-developers",
+    "devops-cloud-engineers",
+    "dedicated-teams"
+  ],
+  "pl": {
+    "navLabel": "Specjaliści Data i AI",
+    "metaTitle": "Inżynierowie danych i specjaliści AI | Jelly Labs",
+    "metaDescription": "Inżynierowie danych, specjaliści ML i AI do Twojego zespołu: pipeline’y danych, analityka, LLM, MLOps. Zweryfikowani specjaliści z Polski.",
+    "eyebrow": "DATA / AI",
+    "title": "Inżynierowie danych i specjaliści AI, którzy dowożą do produkcji",
+    "intro": "Dane są, ale nikt im nie ufa? Pilotaż AI działa w prezentacji, a nie w produkcie? Dostarczamy inżynierów danych, specjalistów ML i AI, którzy budują rozwiązania działające na co dzień.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści Data i AI",
+        "body": "Budowa i utrzymanie pipeline’ów danych, hurtowni i platform danych, przygotowanie danych do analityki, wdrażanie modeli ML oraz integracja modeli językowych (LLM) z produktami i procesami firmy.\n\nKładziemy nacisk na to, co dzieje się po prototypie: monitorowanie, jakość danych, koszty i bezpieczeństwo."
+      },
+      {
+        "heading": "Jak weryfikujemy specjalistów Data i AI",
+        "body": "Rozmawiamy o projektach, które kandydat doprowadził do produkcji, o jakości danych, ograniczeniach modeli i o tym, jak tłumaczy wyniki osobom nietechnicznym."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "Python, SQL, Spark, dbt,",
+      "Airflow, Databricks, Snowflake, BigQuery,",
+      "Azure Data Factory, AWS Glue,",
+      "PyTorch, scikit-learn, MLflow,",
+      "LLM, RAG, wektorowe bazy danych."
+    ],
+    "faq": [
+      {
+        "q": "Czy pomożecie wdrożyć AI w firmie?",
+        "a": "Dostarczamy specjalistów, którzy integrują modele językowe z Twoimi systemami i danymi, z uwzględnieniem kosztów i bezpieczeństwa."
+      },
+      {
+        "q": "Inżynier danych czy data scientist?",
+        "a": "Inżynier danych buduje infrastrukturę i przepływ danych, data scientist tworzy modele i analizy. Pomożemy ustalić, kogo potrzebujesz najpierw."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "Data and AI specialists",
+    "metaTitle": "Data engineers and AI specialists | Jelly Labs",
+    "metaDescription": "Verified data engineers, ML and AI specialists for your team: data pipelines, analytics, LLMs, MLOps. Staff augmentation from Poland.",
+    "eyebrow": "DATA / AI",
+    "title": "Data engineers and AI specialists who ship to production",
+    "intro": "Data exists but nobody trusts it? The AI pilot works in a demo but not in the product? We provide data engineers, ML and AI specialists who build solutions that work every day.",
+    "sections": [
+      {
+        "heading": "What our data and AI specialists work on",
+        "body": "Building and running data pipelines, warehouses and data platforms, preparing data for analytics, deploying ML models and integrating large language models (LLMs) with your products and processes.\n\nWe focus on what happens after the prototype: monitoring, data quality, cost and security."
+      },
+      {
+        "heading": "How we verify data and AI specialists",
+        "body": "We discuss projects the candidate took to production, data quality, model limitations and how they explain results to non-technical people."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "Python, SQL, Spark, dbt,",
+      "Airflow, Databricks, Snowflake, BigQuery,",
+      "Azure Data Factory, AWS Glue,",
+      "PyTorch, scikit-learn, MLflow,",
+      "LLMs, RAG, vector databases."
+    ],
+    "faq": [
+      {
+        "q": "Can you help bring AI into our company?",
+        "a": "We provide specialists who integrate language models with your systems and data, with cost and security in mind."
+      },
+      {
+        "q": "Data engineer or data scientist?",
+        "a": "A data engineer builds the infrastructure and data flow; a data scientist builds models and analyses. We help you decide whom you need first."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

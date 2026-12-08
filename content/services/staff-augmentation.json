@@ -1,0 +1,107 @@
+{
+  "kind": "service",
+  "order": 1,
+  "published": true,
+  "related": [
+    "dedicated-teams",
+    "it-recruitment",
+    "dotnet-developers",
+    "java-developers"
+  ],
+  "pl": {
+    "navLabel": "Outsourcing programistów (staff augmentation)",
+    "metaTitle": "Outsourcing programistów i staff augmentation | Jelly Labs",
+    "metaDescription": "Outsourcing programistów w modelu staff augmentation: zweryfikowani specjaliści IT dołączają do Twojego zespołu. Od jednej osoby po cały zespół. Polska.",
+    "eyebrow": "STAFF AUGMENTATION",
+    "title": "Outsourcing programistów, którzy wchodzą w Twój zespół, a nie obok niego",
+    "intro": "Potrzebujesz specjalisty na już, a rekrutacja na etat trwa miesiącami? W modelu staff augmentation dostarczamy zweryfikowanych programistów i inżynierów, którzy pracują w Twoich narzędziach, procesach i rytmie zespołu.",
+    "sections": [
+      {
+        "heading": "Czym jest staff augmentation",
+        "body": "Staff augmentation (nazywany też outsourcingiem programistów lub body leasingiem IT) to model, w którym rozbudowujesz własny zespół o zewnętrznych specjalistów. Ty prowadzisz projekt i ustalasz priorytety, a my odpowiadamy za znalezienie, zweryfikowanie i utrzymanie współpracy z właściwą osobą.\n\nTo dobre rozwiązanie, gdy brakuje konkretnej kompetencji, rośnie backlog, startuje nowy projekt albo ktoś z zespołu odchodzi i nie możesz czekać na pełną rekrutację."
+      },
+      {
+        "heading": "Jak dobieramy specjalistów",
+        "body": "Zaczynamy od rozmowy o kontekście: technologii, dojrzałości zespołu, sposobie pracy i tym, co ma się zmienić po dołączeniu nowej osoby. Dopiero potem szukamy ludzi.\n\nKażdego kandydata weryfikujemy technicznie i pod kątem komunikacji. Przedstawiamy krótką listę osób z opisem, dlaczego pasują, i aktualnie potwierdzoną dostępnością, a nie stos przypadkowych CV."
+      },
+      {
+        "heading": "Odpowiedzialność po starcie",
+        "body": "Nasza praca nie kończy się na przedstawieniu kandydata. Jesteśmy w kontakcie z Tobą i ze specjalistą przez całą współpracę, reagujemy na sygnały, zanim staną się problemem, i pomagamy przy zmianach skali zespołu."
+      }
+    ],
+    "highlightsTitle": "Kiedy staff augmentation ma sens",
+    "highlights": [
+      "nagły wzrost zapotrzebowania lub przesunięty termin,",
+      "brak trudno dostępnej kompetencji w zespole,",
+      "długoterminowe rozszerzenie zespołu (team extension),",
+      "zastępstwo za osobę, która odchodzi,",
+      "start projektu przed zakończeniem rekrutacji na etat."
+    ],
+    "faq": [
+      {
+        "q": "Czym różni się outsourcing programistów od software house’u?",
+        "a": "W software house’ie przekazujesz cały projekt zewnętrznej firmie. W staff augmentation specjalista pracuje w Twoim zespole, a Ty zachowujesz kontrolę nad produktem, priorytetami i kodem."
+      },
+      {
+        "q": "Na jak długo można zatrudnić specjalistę?",
+        "a": "Od krótkich, kilkumiesięcznych zleceń po wieloletnią współpracę. Długość i zasady zakończenia ustalamy przed startem."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Szczegóły modelu współpracy i rozliczeń ustalamy indywidualnie przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Zawsze przedstawiamy kandydatów do rozmowy z Twoim zespołem. Decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "IT staff augmentation",
+    "metaTitle": "IT staff augmentation from Poland | Jelly Labs",
+    "metaDescription": "IT staff augmentation: verified software engineers who join your team, from one specialist to a whole crew. Poland-based, working across Europe.",
+    "eyebrow": "STAFF AUGMENTATION",
+    "title": "IT staff augmentation: engineers who join your team, not sit beside it",
+    "intro": "Need a specialist now while a permanent hire takes months? We provide verified developers and engineers who work in your tools, processes and team rhythm.",
+    "sections": [
+      {
+        "heading": "What staff augmentation is",
+        "body": "Staff augmentation (also called team extension or IT outsourcing of people) means growing your own team with external specialists. You lead the project and set priorities; we find, verify and look after the collaboration with the right person.\n\nIt fits when a skill is missing, the backlog grows, a new project starts, or someone leaves and you cannot wait for a full hiring process."
+      },
+      {
+        "heading": "How we match specialists",
+        "body": "We start with context: technology, team maturity, ways of working and what should change once the new person joins. Only then do we search.\n\nEvery candidate is verified technically and for communication. You get a short list with the reasons each person fits and confirmed current availability, not a pile of random CVs."
+      },
+      {
+        "heading": "Accountability after the start",
+        "body": "Our job does not end at introducing a candidate. We stay in touch with you and the specialist throughout, act on early signals before they become problems, and help when the team needs to scale."
+      }
+    ],
+    "highlightsTitle": "When staff augmentation makes sense",
+    "highlights": [
+      "a sudden spike in demand or a moved deadline,",
+      "a hard-to-find skill missing from the team,",
+      "long-term team extension,",
+      "covering for someone who is leaving,",
+      "starting a project before a permanent hire is done."
+    ],
+    "faq": [
+      {
+        "q": "How is staff augmentation different from a software house?",
+        "a": "With a software house you hand over the whole project. With staff augmentation the specialist works inside your team and you keep control of the product, priorities and code."
+      },
+      {
+        "q": "How long can I engage a specialist?",
+        "a": "From a few months to multi-year collaborations. Duration and exit terms are agreed before the start."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed individually before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team before any decision, and the decision is yours."
+      }
+    ]
+  }
+}

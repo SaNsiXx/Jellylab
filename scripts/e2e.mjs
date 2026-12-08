@@ -147,6 +147,19 @@ for (const gone of ["/talent", "/how-it-works", "/insights", "/jelly-box-terms"]
   ok(`${gone} removed (404)`, res.status() === 404, String(res.status()));
 }
 
+// ── Service landing pages ──
+await go(`${base}/solutions`);
+const svcLink = page.locator('a[href="/services/staff-augmentation"]').first();
+ok("solutions page links to service pages", (await svcLink.count()) > 0);
+await svcLink.click();
+await page.waitForURL("**/services/staff-augmentation", { timeout: 10000 }).catch(() => {});
+ok("service page has one H1", (await page.locator("h1").count()) === 1, page.url());
+await go(`${base}/pl/services/dotnet-developers`);
+ok("PL technology page renders with FAQ", (await page.locator("h1").innerText()).includes(".NET") && (await page.locator("details").count()) > 0);
+ok("unknown service is 404", (await page.request.get(`${base}/services/does-not-exist`)).status() === 404);
+const sitemapXml = await (await page.request.get(`${base}/sitemap.xml`)).text();
+ok("sitemap lists service pages", sitemapXml.includes("/pl/services/java-developers"));
+
 // ── PL parity ──
 await go(`${base}/pl/contact`);
 ok("PL contact form localised", await page.getByRole("button", { name: "WYŚLIJ SYGNAŁ" }).isVisible());

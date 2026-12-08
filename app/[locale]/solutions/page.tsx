@@ -1,7 +1,9 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { toLocale } from "@/i18n/locale";
 import { pageMetadata, absoluteUrl, localizedPath } from "@/lib/seo";
-import { crewHref, routes } from "@/lib/site";
+import { crewHref, routes, serviceHref } from "@/lib/site";
+import { Link } from "@/i18n/navigation";
+import { listServices } from "@/lib/content/services";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { ButtonLink } from "@/components/ui/Button";
@@ -24,6 +26,12 @@ export default async function SolutionsPage({ params }: PageProps<"/[locale]/sol
   const t = await getTranslations("solutionsPage");
   const tc = await getTranslations("cta");
   const caps = t.raw("capabilities") as { area: string; stack: string }[];
+  const ts = await getTranslations("servicesPage");
+  const pages = await listServices();
+  const groups = [
+    { label: ts("servicesLabel"), items: pages.filter((p) => p.kind === "service") },
+    { label: ts("technologiesLabel"), items: pages.filter((p) => p.kind === "technology") },
+  ].filter((g) => g.items.length > 0);
 
   const services = [
     { key: "staffAug", icon: "staff-augmentation" as IconName, list: t.raw("staffAug.list") as string[], cta: tc("requestSpecialists") },
@@ -79,6 +87,30 @@ export default async function SolutionsPage({ params }: PageProps<"/[locale]/sol
           ))}
         </dl>
       </Section>
+
+      {groups.length > 0 && (
+        <Section labelledBy="services-list-title" className="border-t border-line">
+          <h2 id="services-list-title" className="h2"><NeonHeadline text={ts("listTitle")} /></h2>
+          <p className="lead mt-4">{ts("listIntro")}</p>
+          <div className="mt-12 grid gap-10 lg:grid-cols-2">
+            {groups.map((g) => (
+              <div key={g.label}>
+                <h3 className="eyebrow">{g.label}</h3>
+                <ul className="mt-5 divide-y divide-line border-y border-line">
+                  {g.items.map((p) => (
+                    <li key={p.id}>
+                      <Link href={serviceHref(p.id)} className="group flex min-h-14 items-center justify-between gap-6 py-3 font-display text-lg font-medium tracking-tight transition-colors hover:text-cyan sm:text-xl">
+                        {p[locale].navLabel}
+                        <span aria-hidden="true" className="text-muted transition-transform group-hover:translate-x-1">→</span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </Section>
+      )}
 
       <FinalCTA />
 

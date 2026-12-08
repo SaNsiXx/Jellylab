@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 5,
+  "published": true,
+  "related": [
+    "dedicated-teams",
+    "dotnet-developers",
+    "java-developers"
+  ],
+  "pl": {
+    "navLabel": "Inżynierowie DevOps i Cloud",
+    "metaTitle": "Inżynierowie DevOps i Cloud – AWS, Azure | Jelly Labs",
+    "metaDescription": "Inżynierowie DevOps i Cloud do Twojego zespołu: AWS, Azure, GCP, Kubernetes, Terraform, CI/CD. Zweryfikowani specjaliści z Polski.",
+    "eyebrow": "DEVOPS / CLOUD",
+    "title": "Inżynierowie DevOps i Cloud, którzy upraszczają, a nie komplikują",
+    "intro": "Wolne wdrożenia, rosnące rachunki za chmurę i infrastruktura, którą rozumie jedna osoba? Dostarczamy inżynierów DevOps i Cloud, którzy porządkują środowiska i automatyzują to, co powtarzalne.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści DevOps",
+        "body": "Projektowanie i utrzymanie infrastruktury w AWS, Azure i GCP, infrastruktura jako kod w Terraformie, konteneryzacja i Kubernetes, pipeline’y CI/CD, monitoring oraz optymalizacja kosztów chmury.\n\nWspieramy też migracje do chmury i wdrażanie praktyk bezpieczeństwa w procesie wytwarzania oprogramowania."
+      },
+      {
+        "heading": "Jak weryfikujemy inżynierów DevOps",
+        "body": "Rozmawiamy o realnych środowiskach kandydata: skali, incydentach, decyzjach architektonicznych i automatyzacji. Sprawdzamy, czy potrafi przekazywać wiedzę zespołowi, a nie tylko trzymać ją u siebie."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "AWS, Azure, GCP,",
+      "Kubernetes, Docker, Helm,",
+      "Terraform, Ansible, Pulumi,",
+      "GitHub Actions, GitLab CI, Azure DevOps,",
+      "Prometheus, Grafana, Datadog."
+    ],
+    "faq": [
+      {
+        "q": "Czy pomożecie w migracji do chmury?",
+        "a": "Tak. Dobieramy wtedy specjalistów z doświadczeniem w migracjach do konkretnej chmury, której używasz lub którą wybierasz."
+      },
+      {
+        "q": "Czy inżynier DevOps może pracować dla kilku zespołów?",
+        "a": "Tak, to częsty model. Zakres i priorytety ustalamy przed startem."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "DevOps and cloud engineers",
+    "metaTitle": "DevOps and cloud engineers – AWS, Azure | Jelly Labs",
+    "metaDescription": "Verified DevOps and cloud engineers for your team: AWS, Azure, GCP, Kubernetes, Terraform, CI/CD. Staff augmentation from Poland.",
+    "eyebrow": "DEVOPS / CLOUD",
+    "title": "DevOps and cloud engineers who simplify, not complicate",
+    "intro": "Slow releases, growing cloud bills and infrastructure only one person understands? We provide DevOps and cloud engineers who tidy environments and automate what repeats.",
+    "sections": [
+      {
+        "heading": "What our DevOps specialists work on",
+        "body": "Designing and running infrastructure on AWS, Azure and GCP, infrastructure as code with Terraform, containers and Kubernetes, CI/CD pipelines, monitoring and cloud cost optimisation.\n\nWe also support cloud migrations and bringing security practices into the delivery process."
+      },
+      {
+        "heading": "How we verify DevOps engineers",
+        "body": "We discuss the candidate's real environments: scale, incidents, architecture decisions and automation, and check that they share knowledge with the team instead of keeping it to themselves."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "AWS, Azure, GCP,",
+      "Kubernetes, Docker, Helm,",
+      "Terraform, Ansible, Pulumi,",
+      "GitHub Actions, GitLab CI, Azure DevOps,",
+      "Prometheus, Grafana, Datadog."
+    ],
+    "faq": [
+      {
+        "q": "Can you help with a cloud migration?",
+        "a": "Yes. We match specialists experienced in migrations to the specific cloud you use or are choosing."
+      },
+      {
+        "q": "Can a DevOps engineer support several teams?",
+        "a": "Yes, it is a common model. Scope and priorities are agreed before the start."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

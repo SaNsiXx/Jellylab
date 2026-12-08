@@ -1,0 +1,105 @@
+{
+  "kind": "service",
+  "order": 3,
+  "published": true,
+  "related": [
+    "staff-augmentation",
+    "dedicated-teams"
+  ],
+  "pl": {
+    "navLabel": "Rekrutacja IT dla firm",
+    "metaTitle": "Rekrutacja IT i rekrutacja programistów | Jelly Labs",
+    "metaDescription": "Rekrutacja IT dla firm: znajdziemy i zweryfikujemy programistów oraz specjalistów IT do zatrudnienia u Ciebie. Rzetelny proces, uczciwa komunikacja.",
+    "eyebrow": "REKRUTACJA IT",
+    "title": "Rekrutacja IT, która zaczyna się od zrozumienia roli",
+    "intro": "Chcesz zatrudnić specjalistę na stałe u siebie? Prowadzimy rekrutację programistów i specjalistów IT od opisu roli po ofertę, z weryfikacją techniczną i uczciwą komunikacją z kandydatami.",
+    "sections": [
+      {
+        "heading": "Jak wygląda proces",
+        "body": "Zaczynamy od rozmowy o roli: zakresie, zespole, technologiach i tym, co naprawdę przekonuje dobrych kandydatów do zmiany pracy. Razem doprecyzowujemy profil i warunki.\n\nNastępnie docieramy do kandydatów, weryfikujemy ich technicznie i komunikacyjnie, a Tobie przedstawiamy krótką listę osób z uzasadnieniem. Wspieramy też etap oferty i negocjacji."
+      },
+      {
+        "heading": "Weryfikacja, a nie przesyłanie CV",
+        "body": "Rynek nie potrzebuje kolejnej maszyny do przesyłania CV. Każdy przedstawiony kandydat przeszedł rozmowę z nami, zna kontekst roli i jest realnie zainteresowany Twoją ofertą."
+      },
+      {
+        "heading": "Dobre doświadczenie kandydata",
+        "body": "Kandydaci dostają kontekst projektu przed rozmową, jasne informacje o warunkach i feedback po każdym etapie. To wpływa na to, jak postrzegana jest Twoja firma, także przez osoby, które nie dostaną oferty."
+      }
+    ],
+    "highlightsTitle": "Kogo rekrutujemy",
+    "highlights": [
+      "programistów backend i frontend,",
+      "inżynierów DevOps i Cloud,",
+      "testerów i inżynierów QA automation,",
+      "specjalistów Data i AI,",
+      "liderów technicznych i architektów."
+    ],
+    "faq": [
+      {
+        "q": "Czym różni się rekrutacja IT od staff augmentation?",
+        "a": "W rekrutacji specjalista zostaje zatrudniony bezpośrednio przez Twoją firmę. W staff augmentation pracuje u Ciebie, ale współpracuje z nami."
+      },
+      {
+        "q": "Ile trwa rekrutacja programisty?",
+        "a": "To zależy od roli, seniority i warunków. Realny harmonogram ustalamy po pierwszej rozmowie o profilu."
+      },
+      {
+        "q": "Czy rekrutujecie na umowę o pracę i B2B?",
+        "a": "Tak. Forma zatrudnienia zależy od Ciebie i oczekiwań kandydatów na danym rynku."
+      },
+      {
+        "q": "Jakie są warunki współpracy?",
+        "a": "Warunki, w tym model rozliczenia i gwarancję, ustalamy indywidualnie przed rozpoczęciem rekrutacji."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "IT recruitment",
+    "metaTitle": "IT recruitment and developer hiring | Jelly Labs",
+    "metaDescription": "IT recruitment for companies: we find and verify developers and IT specialists for you to hire directly. A thorough process and honest communication.",
+    "eyebrow": "IT RECRUITMENT",
+    "title": "IT recruitment that starts with understanding the role",
+    "intro": "Want to hire a specialist directly? We run recruitment for developers and IT specialists from the role description to the offer, with technical verification and honest communication with candidates.",
+    "sections": [
+      {
+        "heading": "How the process works",
+        "body": "We start with the role: scope, team, technology and what actually convinces good candidates to move. Together we sharpen the profile and terms.\n\nThen we reach candidates, verify them technically and for communication, and give you a short list with reasons. We also support the offer and negotiation stage."
+      },
+      {
+        "heading": "Verification, not CV forwarding",
+        "body": "The market does not need another CV-forwarding machine. Every candidate we present has spoken with us, knows the context of the role and is genuinely interested in your offer."
+      },
+      {
+        "heading": "A good candidate experience",
+        "body": "Candidates get project context before interviews, clear information on terms and feedback after every stage. That shapes how your company is seen, including by people who do not get an offer."
+      }
+    ],
+    "highlightsTitle": "Who we recruit",
+    "highlights": [
+      "backend and frontend developers,",
+      "DevOps and cloud engineers,",
+      "testers and QA automation engineers,",
+      "data and AI specialists,",
+      "tech leads and architects."
+    ],
+    "faq": [
+      {
+        "q": "How is IT recruitment different from staff augmentation?",
+        "a": "In recruitment the specialist is hired directly by your company. In staff augmentation they work in your team but contract with us."
+      },
+      {
+        "q": "How long does hiring a developer take?",
+        "a": "It depends on the role, seniority and terms. We set a realistic timeline after the first conversation about the profile."
+      },
+      {
+        "q": "Do you recruit for employment and B2B contracts?",
+        "a": "Yes. The form of employment is your choice and depends on candidate expectations in the market."
+      },
+      {
+        "q": "What are the terms?",
+        "a": "Terms, including the fee model and guarantee, are agreed individually before recruitment starts."
+      }
+    ]
+  }
+}

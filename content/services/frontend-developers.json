@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 4,
+  "published": true,
+  "related": [
+    "staff-augmentation",
+    "qa-testers",
+    "dotnet-developers"
+  ],
+  "pl": {
+    "navLabel": "Programiści React i frontend",
+    "metaTitle": "Programiści React, Angular i frontend | Jelly Labs",
+    "metaDescription": "Programiści frontend do Twojego zespołu: React, Next.js, Angular, Vue, TypeScript. Zweryfikowani specjaliści frontend w modelu outsourcingu z Polski.",
+    "eyebrow": "FRONTEND",
+    "title": "Programiści React i frontend, którzy dbają o użytkownika",
+    "intro": "Interfejs to pierwsze, co widzi Twój klient. Dostarczamy programistów React, Angular i Vue, którzy łączą solidny kod z dbałością o wydajność i dostępność.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści frontend",
+        "body": "Budowa i rozwój aplikacji w React i Next.js, Angularze oraz Vue, projektowanie systemów komponentów, optymalizacja wydajności i dostępności (WCAG) oraz integracja z API.\n\nPomagamy też przy migracjach, np. ze starszych wersji frameworków lub z JavaScriptu do TypeScriptu."
+      },
+      {
+        "heading": "Jak weryfikujemy programistów frontend",
+        "body": "Patrzymy na architekturę aplikacji, zarządzanie stanem, testy, wydajność i to, jak kandydat współpracuje z projektantami i backendem."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "React, Next.js, TypeScript,",
+      "Angular, RxJS, Vue, Nuxt,",
+      "Tailwind, design systemy, Storybook,",
+      "testy: Jest, Playwright, Cypress,",
+      "dostępność i Core Web Vitals."
+    ],
+    "faq": [
+      {
+        "q": "React czy Angular?",
+        "a": "Dostarczamy specjalistów w obu oraz w Vue. Dobieramy osobę do technologii i architektury Twojej aplikacji."
+      },
+      {
+        "q": "Czy programiści frontend dbają o SEO i wydajność?",
+        "a": "Tak, przy projektach, w których ma to znaczenie, szukamy osób z doświadczeniem w Next.js, renderowaniu po stronie serwera i Core Web Vitals."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "React and frontend developers",
+    "metaTitle": "React, Angular and frontend developers | Jelly Labs",
+    "metaDescription": "Verified frontend developers for your team: React, Next.js, Angular, Vue, TypeScript. Frontend staff augmentation from Poland.",
+    "eyebrow": "FRONTEND",
+    "title": "React and frontend developers who care about the user",
+    "intro": "The interface is the first thing your customer sees. We provide React, Angular and Vue developers who combine solid code with care for performance and accessibility.",
+    "sections": [
+      {
+        "heading": "What our frontend specialists work on",
+        "body": "Building and evolving React and Next.js, Angular and Vue applications, component systems, performance and accessibility (WCAG) work, and API integration.\n\nWe also help with migrations, such as upgrading older framework versions or moving from JavaScript to TypeScript."
+      },
+      {
+        "heading": "How we verify frontend developers",
+        "body": "We look at application architecture, state management, testing, performance and how the candidate works with designers and backend."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "React, Next.js, TypeScript,",
+      "Angular, RxJS, Vue, Nuxt,",
+      "Tailwind, design systems, Storybook,",
+      "testing: Jest, Playwright, Cypress,",
+      "accessibility and Core Web Vitals."
+    ],
+    "faq": [
+      {
+        "q": "React or Angular?",
+        "a": "We provide specialists in both and in Vue, matched to your application's technology and architecture."
+      },
+      {
+        "q": "Do your frontend developers care about SEO and performance?",
+        "a": "Yes. Where it matters we look for people experienced with Next.js, server-side rendering and Core Web Vitals."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

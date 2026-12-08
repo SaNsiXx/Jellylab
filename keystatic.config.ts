@@ -35,18 +35,70 @@ function legal(locale: "en" | "pl", doc: "privacy" | "cookies", label: string) {
 }
 
 const textPair = (label: string) => fields.object({ en: fields.text({ label: "EN", validation: { length: { min: 1 } } }), pl: fields.text({ label: "PL", validation: { length: { min: 1 } } }) }, { label });
+
+const multi = (label: string, description?: string) => fields.text({ label, description, multiline: true, validation: { length: { min: 1 } } });
+const line = (label: string, description?: string) => fields.text({ label, description, validation: { length: { min: 1 } } });
+
+/** One language version of a service / technology landing page. */
+const serviceCopy = (label: string) =>
+  fields.object(
+    {
+      navLabel: line("Short name", "Used in link lists, e.g. \".NET developers\"."),
+      metaTitle: line("Google title", "Shown in search results. ~50–60 characters, main search phrase first."),
+      metaDescription: multi("Google description", "Shown under the title in search results. ~140–160 characters."),
+      eyebrow: line("Eyebrow", "Small label above the headline."),
+      title: line("Headline (H1)", "Contains the main search phrase."),
+      intro: multi("Intro"),
+      sections: fields.array(fields.object({ heading: line("Heading"), body: multi("Text", "Separate paragraphs with an empty line.") }), {
+        label: "Sections",
+        itemLabel: (p) => p.fields.heading.value,
+      }),
+      highlightsTitle: line("List heading"),
+      highlights: fields.array(fields.text({ label: "Point" }), { label: "List", itemLabel: (p) => p.value }),
+      faq: fields.array(fields.object({ q: line("Question"), a: multi("Answer") }), { label: "FAQ (also shown in Google)", itemLabel: (p) => p.fields.q.value }),
+    },
+    { label },
+  );
 
 export default config({
   storage: githubRepo ? { kind: "github", repo: githubRepo } : { kind: "local" },
   ui: {
     brand: { name: "Jelly Labs" },
     navigation: {
+      Services: ["services"],
       Careers: ["careers"],
       "Legal — EN": ["privacyEn", "cookiesEn"],
       "Legal — PL": ["privacyPl", "cookiesPl"],
     },
   },
   collections: {
+    // One JSON file per landing page in content/services/ → /services/<id>, listed on /solutions and in the sitemap.
+    services: collection({
+      label: "Services & technologies",
+      path: "content/services/*",
+      slugField: "id",
+      format: { data: "json" },
+      columns: ["id", "kind"],
+      schema: {
+        id: fields.slug({
+          name: { label: "Page ID", description: "Becomes the address: /services/<id>. Lowercase, e.g. java-developers. Do not change after publishing." },
+          slug: { label: "File name" },
+        }),
+        kind: fields.select({
+          label: "Group",
+          options: [
+            { label: "How we work (service)", value: "service" },
+            { label: "Technology", value: "technology" },
+          ],
+          defaultValue: "technology",
+        }),
+        order: fields.integer({ label: "Order in the list", defaultValue: 100 }),
+        published: fields.checkbox({ label: "Published", defaultValue: false }),
+        related: fields.array(fields.text({ label: "Page ID" }), { label: "Related pages (IDs)", itemLabel: (p) => p.value }),
+        pl: serviceCopy("Polski"),
+        en: serviceCopy("English"),
+      },
+    }),
     // One JSON file per offer in content/careers/ → /careers and the "Applying for" chip on the candidate form.
     careers: collection({
       label: "Job offers",

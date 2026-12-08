@@ -66,3 +66,16 @@ stores the exact text and version shown. Cookie banner policy version: `lib/anal
   `components/ui/BrandArt.tsx → RASTER` (keep the original in `assets/generated/`).
 - Logo: `components/layout/Wordmark.tsx` (see `docs/ASSETS.md`).
 - Prompts for new imagery: `docs/IMAGE_PROMPTS.md`.
+
+## Service & technology pages (SEO)
+
+Landing pages at `/services/<id>` (EN) and `/pl/services/<id>` (PL), one JSON file each in `content/services/`.
+Edit them in the content panel: `/keystatic` → **Services & technologies**.
+
+- **Group**: "How we work" (service models) or "Technology". Both lists appear on `/solutions`.
+- **Google title / description**: what shows in search results. Put the phrase people search for first
+  (e.g. "Programiści Java"); keep titles ~50–60 characters and descriptions ~140–160.
+- **Headline (H1)** should contain the same phrase. **FAQ** answers also appear as FAQ data for Google.
+- **Related pages**: IDs of other service pages, shown as links at the bottom (internal linking helps SEO).
+- New pages appear in `sitemap.xml` automatically. Do not change a page ID after publishing (it is the URL).
+- Only write facts that are true: no invented clients, numbers or guarantees.

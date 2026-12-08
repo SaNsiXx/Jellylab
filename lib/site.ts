@@ -17,6 +17,9 @@ export const routes = {
   cookies: "/cookies",
 } as const;
 
+/** Service / technology landing page (content/services/<id>.json). */
+export const serviceHref = (id: string) => `/services/${id}`;
+
 /** Where "BUILD YOUR CREW" / "ASK ABOUT SPECIALISTS" land: the client request form on the contact page. */
 export const crewHref = () => ({ pathname: routes.contact, query: { form: "crew" } });
 

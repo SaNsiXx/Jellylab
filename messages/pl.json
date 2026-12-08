@@ -578,5 +578,14 @@
   "legal": {
     "draftBanner": "WERSJA ROBOCZA — wyłącznie struktura, nie stanowi porady prawnej. Musi zostać uzupełniona i zatwierdzona przez prawnika / IOD przed publikacją.",
     "lastUpdated": "Ostatnia aktualizacja"
+  },
+  "servicesPage": {
+    "allServices": "Wszystkie usługi",
+    "faqTitle": "FAQ",
+    "relatedTitle": "Powiązane usługi",
+    "listTitle": "Usługi",
+    "listIntro": "Modele współpracy i technologie, w których najczęściej dostarczamy specjalistów.",
+    "servicesLabel": "Modele współpracy",
+    "technologiesLabel": "Technologie"
   }
 }

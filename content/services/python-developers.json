@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 3,
+  "published": true,
+  "related": [
+    "data-ai-engineers",
+    "staff-augmentation",
+    "devops-cloud-engineers"
+  ],
+  "pl": {
+    "navLabel": "Programiści Python",
+    "metaTitle": "Programiści Python – Django, FastAPI | Jelly Labs",
+    "metaDescription": "Programiści Python do Twojego zespołu: Django, FastAPI, automatyzacja, dane i AI. Zweryfikowani specjaliści Python w modelu outsourcingu z Polski.",
+    "eyebrow": "PYTHON",
+    "title": "Programiści Python od backendu po dane i AI",
+    "intro": "Python napędza aplikacje webowe, automatyzację, przetwarzanie danych i rozwiązania AI. Dostarczamy programistów Python dobranych do tego, do czego faktycznie go używasz.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści Python",
+        "body": "Budowa API i aplikacji w Django oraz FastAPI, automatyzacja procesów, integracje, przetwarzanie danych i budowa usług wykorzystujących modele AI.\n\nDobieramy osoby z doświadczeniem w Twoim obszarze, bo programista aplikacji webowych i inżynier danych w Pythonie to często zupełnie inne profile."
+      },
+      {
+        "heading": "Jak weryfikujemy programistów Python",
+        "body": "Sprawdzamy jakość kodu, testowanie, projektowanie API i znajomość ekosystemu, a przy rolach danych także pracę z dużymi zbiorami i pipeline’ami."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "Python, Django, FastAPI, Flask,",
+      "Celery, Redis, PostgreSQL,",
+      "Pandas, PySpark, Airflow,",
+      "integracje z modelami LLM,",
+      "AWS, GCP, Docker."
+    ],
+    "faq": [
+      {
+        "q": "Czy dostarczacie programistów Python do projektów AI?",
+        "a": "Tak. Do takich projektów szukamy osób z doświadczeniem w integracji modeli i pracy z danymi. Zobacz też naszą stronę o specjalistach Data i AI."
+      },
+      {
+        "q": "Django czy FastAPI?",
+        "a": "Dostarczamy specjalistów w obu. Dobieramy osobę do frameworka, którego używa Twój zespół."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "Python developers",
+    "metaTitle": "Python developers – Django, FastAPI | Jelly Labs",
+    "metaDescription": "Verified Python developers for your team: Django, FastAPI, automation, data and AI. Python staff augmentation from Poland.",
+    "eyebrow": "PYTHON",
+    "title": "Python developers from backend to data and AI",
+    "intro": "Python powers web applications, automation, data processing and AI. We provide Python developers matched to what you actually use it for.",
+    "sections": [
+      {
+        "heading": "What our Python specialists work on",
+        "body": "APIs and applications in Django and FastAPI, process automation, integrations, data processing and services built on AI models.\n\nWe match people with experience in your area, because a Python web developer and a Python data engineer are often very different profiles."
+      },
+      {
+        "heading": "How we verify Python developers",
+        "body": "We check code quality, testing, API design and ecosystem knowledge, and for data roles also work with large datasets and pipelines."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "Python, Django, FastAPI, Flask,",
+      "Celery, Redis, PostgreSQL,",
+      "Pandas, PySpark, Airflow,",
+      "LLM integrations,",
+      "AWS, GCP, Docker."
+    ],
+    "faq": [
+      {
+        "q": "Do you provide Python developers for AI projects?",
+        "a": "Yes. For those projects we look for people experienced in model integration and data work. See also our page on data and AI specialists."
+      },
+      {
+        "q": "Django or FastAPI?",
+        "a": "We provide specialists in both and match the person to the framework your team uses."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

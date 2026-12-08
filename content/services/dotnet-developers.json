@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 1,
+  "published": true,
+  "related": [
+    "staff-augmentation",
+    "devops-cloud-engineers",
+    "frontend-developers"
+  ],
+  "pl": {
+    "navLabel": "Programiści .NET",
+    "metaTitle": "Programiści .NET i C# – outsourcing | Jelly Labs",
+    "metaDescription": "Programiści .NET i C# do Twojego zespołu: ASP.NET Core, Azure, mikroserwisy, modernizacja systemów. Zweryfikowani specjaliści, outsourcing z Polski.",
+    "eyebrow": ".NET / C#",
+    "title": "Programiści .NET, którzy znają nie tylko składnię C#",
+    "intro": "Szukasz programisty .NET do rozwoju aplikacji biznesowej, API albo migracji starszego systemu? Dostarczamy zweryfikowanych specjalistów .NET i C#, od mid po architektów.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści .NET",
+        "body": "Budowa i rozwój aplikacji w ASP.NET Core, projektowanie API i mikroserwisów, integracje systemów oraz praca z bazami danych SQL Server i PostgreSQL.\n\nCzęsto wspieramy też modernizację: migrację z .NET Framework do nowoczesnego .NET, przenoszenie aplikacji do chmury Azure i porządkowanie architektury, która urosła szybciej niż plan."
+      },
+      {
+        "heading": "Jak weryfikujemy programistów .NET",
+        "body": "Sprawdzamy nie tylko znajomość C# i frameworka, ale też podejście do projektowania, testów i pracy z istniejącym kodem. Rozmawiamy o realnych projektach kandydata, a nie o definicjach z podręcznika."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "C#, .NET, ASP.NET Core, Entity Framework,",
+      "Azure, AWS, Docker, Kubernetes,",
+      "SQL Server, PostgreSQL, Redis,",
+      "mikroserwisy, kolejki, integracje,",
+      "Blazor oraz React / Angular po stronie frontendu."
+    ],
+    "faq": [
+      {
+        "q": "Czy dostarczacie programistów .NET do migracji z .NET Framework?",
+        "a": "Tak. To częsty scenariusz. Szukamy wtedy osób, które mają za sobą podobne migracje i potrafią je zaplanować etapami."
+      },
+      {
+        "q": "Jakie seniority programistów .NET dostarczacie?",
+        "a": "Od mid przez senior po tech leadów i architektów. Poziom dobieramy do zadania i zespołu."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": ".NET developers",
+    "metaTitle": ".NET and C# developers for hire | Jelly Labs",
+    "metaDescription": "Verified .NET and C# developers for your team: ASP.NET Core, Azure, microservices, legacy modernisation. Staff augmentation from Poland.",
+    "eyebrow": ".NET / C#",
+    "title": ".NET developers who know more than C# syntax",
+    "intro": "Looking for a .NET developer to grow a business application, build APIs or migrate a legacy system? We provide verified .NET and C# specialists, from mid-level to architects.",
+    "sections": [
+      {
+        "heading": "What our .NET specialists work on",
+        "body": "Building and evolving ASP.NET Core applications, designing APIs and microservices, system integrations and work with SQL Server and PostgreSQL.\n\nWe often support modernisation too: moving from .NET Framework to modern .NET, migrating to Azure and tidying architecture that grew faster than the plan."
+      },
+      {
+        "heading": "How we verify .NET developers",
+        "body": "We check more than C# and framework knowledge: design approach, testing and working with existing code. We discuss the candidate's real projects, not textbook definitions."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "C#, .NET, ASP.NET Core, Entity Framework,",
+      "Azure, AWS, Docker, Kubernetes,",
+      "SQL Server, PostgreSQL, Redis,",
+      "microservices, queues, integrations,",
+      "Blazor and React / Angular on the frontend."
+    ],
+    "faq": [
+      {
+        "q": "Do you provide .NET developers for .NET Framework migrations?",
+        "a": "Yes, it is a common case. We look for people who have done similar migrations and can plan them in stages."
+      },
+      {
+        "q": "What seniority of .NET developers do you provide?",
+        "a": "From mid-level and senior to tech leads and architects, matched to the task and team."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

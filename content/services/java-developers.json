@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 2,
+  "published": true,
+  "related": [
+    "staff-augmentation",
+    "devops-cloud-engineers",
+    "dedicated-teams"
+  ],
+  "pl": {
+    "navLabel": "Programiści Java",
+    "metaTitle": "Programiści Java i Spring – outsourcing | Jelly Labs",
+    "metaDescription": "Programiści Java do Twojego zespołu: Spring Boot, mikroserwisy, Kafka, chmura. Zweryfikowani specjaliści Java w modelu outsourcingu z Polski.",
+    "eyebrow": "JAVA",
+    "title": "Programiści Java do systemów, które muszą działać",
+    "intro": "Rozwijasz system transakcyjny, platformę integracyjną albo backend dużej aplikacji? Dostarczamy zweryfikowanych programistów Java i Kotlin, którzy dobrze czują się w złożonych środowiskach.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści Java",
+        "body": "Rozwój backendu w Spring Boot, projektowanie mikroserwisów i architektury zdarzeniowej z Kafką, integracje z systemami zewnętrznymi oraz optymalizacja wydajności.\n\nWspieramy też utrzymanie i modernizację dużych systemów, w tym przenoszenie monolitów do architektury usług i do chmury."
+      },
+      {
+        "heading": "Jak weryfikujemy programistów Java",
+        "body": "Rozmawiamy o projektowaniu, testowaniu, wydajności i pracy w dużych bazach kodu. Liczy się dla nas to, jak kandydat podejmuje decyzje techniczne i jak o nich komunikuje."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "Java, Kotlin, Spring Boot, Hibernate,",
+      "Kafka, RabbitMQ, mikroserwisy,",
+      "AWS, GCP, Azure, Kubernetes,",
+      "PostgreSQL, Oracle, MongoDB,",
+      "JUnit, Testcontainers, CI/CD."
+    ],
+    "faq": [
+      {
+        "q": "Czy dostarczacie programistów Java do projektów w finansach?",
+        "a": "Tak, szukamy wtedy osób z doświadczeniem w systemach wymagających wysokiej niezawodności i bezpieczeństwa."
+      },
+      {
+        "q": "Czy znajdziecie programistę Java z Kotlinem?",
+        "a": "Tak. Wielu naszych specjalistów pracuje w obu językach."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "Java developers",
+    "metaTitle": "Java and Spring developers for hire | Jelly Labs",
+    "metaDescription": "Verified Java developers for your team: Spring Boot, microservices, Kafka, cloud. Java staff augmentation from Poland.",
+    "eyebrow": "JAVA",
+    "title": "Java developers for systems that have to work",
+    "intro": "Growing a transactional system, an integration platform or the backend of a large application? We provide verified Java and Kotlin developers who are at home in complex environments.",
+    "sections": [
+      {
+        "heading": "What our Java specialists work on",
+        "body": "Spring Boot backends, microservices and event-driven architecture with Kafka, integrations with external systems and performance tuning.\n\nWe also support maintaining and modernising large systems, including moving monoliths to services and to the cloud."
+      },
+      {
+        "heading": "How we verify Java developers",
+        "body": "We discuss design, testing, performance and working in large codebases. What matters is how the candidate makes technical decisions and communicates them."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "Java, Kotlin, Spring Boot, Hibernate,",
+      "Kafka, RabbitMQ, microservices,",
+      "AWS, GCP, Azure, Kubernetes,",
+      "PostgreSQL, Oracle, MongoDB,",
+      "JUnit, Testcontainers, CI/CD."
+    ],
+    "faq": [
+      {
+        "q": "Do you provide Java developers for finance projects?",
+        "a": "Yes. We then look for people experienced with systems that require high reliability and security."
+      },
+      {
+        "q": "Can you find a Java developer who also uses Kotlin?",
+        "a": "Yes. Many of our specialists work in both languages."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

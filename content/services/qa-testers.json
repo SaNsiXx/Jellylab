@@ -1,0 +1,106 @@
+{
+  "kind": "technology",
+  "order": 6,
+  "published": true,
+  "related": [
+    "dedicated-teams",
+    "frontend-developers",
+    "staff-augmentation"
+  ],
+  "pl": {
+    "navLabel": "Testerzy i inżynierowie QA",
+    "metaTitle": "Testerzy oprogramowania i QA automation | Jelly Labs",
+    "metaDescription": "Testerzy oprogramowania i inżynierowie QA do Twojego zespołu: testy manualne, automatyzacja, testy wydajności. Zweryfikowani specjaliści z Polski.",
+    "eyebrow": "JAKOŚĆ / QA",
+    "title": "Testerzy i inżynierowie QA, dzięki którym wydajesz spokojniej",
+    "intro": "Błędy wychodzą na produkcji, a regresja zajmuje coraz więcej czasu? Dostarczamy testerów manualnych i inżynierów QA automation, którzy budują jakość w procesie, a nie tylko na jego końcu.",
+    "sections": [
+      {
+        "heading": "W czym pomagają nasi specjaliści QA",
+        "body": "Testy manualne i eksploracyjne, automatyzacja testów UI i API, testy wydajnościowe, budowa strategii testów oraz włączanie testów w pipeline CI/CD.\n\nPomagamy też zespołom, które dopiero zaczynają z automatyzacją: od wyboru narzędzi po pierwsze stabilne zestawy testów."
+      },
+      {
+        "heading": "Jak weryfikujemy testerów",
+        "body": "Sprawdzamy myślenie testerskie, umiejętność opisywania błędów i priorytetyzacji, a przy rolach automatyzujących także jakość kodu testów i ich utrzymywalność."
+      },
+      {
+        "heading": "Jak pracujemy",
+        "body": "Zaczynamy od rozmowy o projekcie, stacku i zespole, do którego dołączy specjalista. Przedstawiamy krótką listę zweryfikowanych osób z uzasadnieniem i potwierdzoną dostępnością, a po starcie pozostajemy w kontakcie z obiema stronami.\n\nSpecjalista może dołączyć do Twojego zespołu w modelu staff augmentation albo stać się częścią dedykowanego zespołu."
+      }
+    ],
+    "highlightsTitle": "Typowe technologie",
+    "highlights": [
+      "Playwright, Cypress, Selenium,",
+      "testy API: Postman, REST Assured,",
+      "k6, JMeter, Gatling,",
+      "Java, TypeScript, Python w automatyzacji,",
+      "Jira, Xray, TestRail."
+    ],
+    "faq": [
+      {
+        "q": "Tester manualny czy automatyzujący?",
+        "a": "Zależy od etapu projektu. Często najlepiej działa połączenie obu ról. Pomożemy dobrać skład do Twojej sytuacji."
+      },
+      {
+        "q": "Czy możecie zbudować automatyzację od zera?",
+        "a": "Tak. Dobieramy wtedy inżyniera QA z doświadczeniem w projektowaniu frameworków testowych."
+      },
+      {
+        "q": "Na jakiej umowie pracują specjaliści?",
+        "a": "Najczęściej na kontrakcie B2B. Model współpracy i rozliczeń ustalamy przed startem."
+      },
+      {
+        "q": "Czy mogę porozmawiać z kandydatem przed decyzją?",
+        "a": "Tak. Kandydaci zawsze spotykają się z Twoim zespołem, a decyzja należy do Ciebie."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "QA engineers and testers",
+    "metaTitle": "Software testers and QA automation | Jelly Labs",
+    "metaDescription": "Verified software testers and QA engineers for your team: manual testing, automation, performance testing. Staff augmentation from Poland.",
+    "eyebrow": "QUALITY / QA",
+    "title": "Testers and QA engineers who let you release with confidence",
+    "intro": "Bugs reach production and regression takes longer every sprint? We provide manual testers and QA automation engineers who build quality into the process, not just at its end.",
+    "sections": [
+      {
+        "heading": "What our QA specialists work on",
+        "body": "Manual and exploratory testing, UI and API test automation, performance testing, test strategy and bringing tests into CI/CD pipelines.\n\nWe also help teams just starting with automation, from choosing tools to the first stable test suites."
+      },
+      {
+        "heading": "How we verify testers",
+        "body": "We check testing mindset, bug reporting and prioritisation, and for automation roles also the quality and maintainability of test code."
+      },
+      {
+        "heading": "How we work",
+        "body": "We start with a conversation about the project, the stack and the team the specialist will join. You get a short list of verified people with reasons and confirmed availability, and after the start we stay in touch with both sides.\n\nThe specialist can join your team through staff augmentation or become part of a dedicated team."
+      }
+    ],
+    "highlightsTitle": "Typical technologies",
+    "highlights": [
+      "Playwright, Cypress, Selenium,",
+      "API testing: Postman, REST Assured,",
+      "k6, JMeter, Gatling,",
+      "Java, TypeScript, Python for automation,",
+      "Jira, Xray, TestRail."
+    ],
+    "faq": [
+      {
+        "q": "Manual or automation tester?",
+        "a": "It depends on the project stage. A mix of both often works best, and we help you choose the line-up."
+      },
+      {
+        "q": "Can you build test automation from scratch?",
+        "a": "Yes. We then match a QA engineer experienced in designing test frameworks."
+      },
+      {
+        "q": "What contract do specialists work on?",
+        "a": "Most often a B2B contract. The collaboration and billing model is agreed before the start."
+      },
+      {
+        "q": "Can I talk to a candidate before deciding?",
+        "a": "Yes. Candidates always meet your team, and the decision is yours."
+      }
+    ]
+  }
+}

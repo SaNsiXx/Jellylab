@@ -578,5 +578,14 @@
   "legal": {
     "draftBanner": "DRAFT — structure only, not legal advice. Must be completed and approved by legal counsel / DPO before publication.",
     "lastUpdated": "Last updated"
+  },
+  "servicesPage": {
+    "allServices": "All services",
+    "faqTitle": "FAQ",
+    "relatedTitle": "Related services",
+    "listTitle": "Services",
+    "listIntro": "Ways to work with us and the technologies we staff most often.",
+    "servicesLabel": "How we work",
+    "technologiesLabel": "Technologies"
   }
 }

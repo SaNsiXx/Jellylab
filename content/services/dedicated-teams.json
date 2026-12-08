@@ -1,0 +1,106 @@
+{
+  "kind": "service",
+  "order": 2,
+  "published": true,
+  "related": [
+    "staff-augmentation",
+    "devops-cloud-engineers",
+    "qa-testers"
+  ],
+  "pl": {
+    "navLabel": "Dedykowane zespoły programistów",
+    "metaTitle": "Dedykowany zespół programistów | Jelly Labs",
+    "metaDescription": "Dedykowany zespół programistów dobrany do Twojego projektu: developerzy, QA, DevOps i lider techniczny. Elastyczna skala, jasna odpowiedzialność.",
+    "eyebrow": "DEDYKOWANE ZESPOŁY",
+    "title": "Dedykowany zespół programistów, złożony pod Twój projekt",
+    "intro": "Gdy jedna osoba to za mało, składamy zespół: programistów, testerów, DevOps i lidera technicznego, którzy pracują razem nad Twoim produktem i rosną lub maleją razem z potrzebami.",
+    "sections": [
+      {
+        "heading": "Kiedy wybrać dedykowany zespół",
+        "body": "Dedykowany zespół sprawdza się, gdy startujesz nowy produkt lub moduł, przejmujesz system po innym dostawcy albo potrzebujesz kilku ról naraz, a nie masz czasu budować zespołu od zera.\n\nW odróżnieniu od pojedynczych specjalistów zespół od początku pracuje jako całość: z ustalonym sposobem pracy, odpowiedzialnościami i punktem kontaktu."
+      },
+      {
+        "heading": "Jak składamy zespół",
+        "body": "Zaczynamy od celów i ograniczeń projektu: zakresu, terminów, technologii i tego, ile chcesz zarządzać sam. Na tej podstawie proponujemy skład zespołu i role.\n\nKażdą osobę weryfikujemy indywidualnie, a skład dobieramy tak, by kompetencje się uzupełniały. Zespół może pracować w Twoich procesach albo z naszym liderem technicznym."
+      },
+      {
+        "heading": "Skala, która się dostosowuje",
+        "body": "Zespół nie jest stały na zawsze. Dodajemy role, gdy projekt przyspiesza, i zmniejszamy skład, gdy wchodzi w fazę utrzymania, bez rozpoczynania wszystkiego od nowa."
+      }
+    ],
+    "highlightsTitle": "Co dostajesz",
+    "highlights": [
+      "zespół dobrany do celu, nie do dostępnych ludzi,",
+      "role uzupełniające się: dev, QA, DevOps, lead,",
+      "jeden punkt kontaktu po naszej stronie,",
+      "elastyczną zmianę składu w czasie,",
+      "przejrzystość: wiesz, kto pracuje nad czym."
+    ],
+    "faq": [
+      {
+        "q": "Ile osób może liczyć zespół?",
+        "a": "Od dwóch–trzech osób po większe składy. Wielkość zależy od zakresu i tempa, jakiego potrzebujesz."
+      },
+      {
+        "q": "Kto zarządza zespołem?",
+        "a": "Ty decydujesz. Zespół może pracować pod Twoim product ownerem i w Twoich procesach albo z liderem technicznym, którego dostarczymy."
+      },
+      {
+        "q": "Czy zespół może przejąć projekt po innym dostawcy?",
+        "a": "Tak. Zaczynamy wtedy od przeglądu kodu, dokumentacji i środowisk, żeby przejęcie było bezpieczne."
+      },
+      {
+        "q": "Czym różni się to od staff augmentation?",
+        "a": "W staff augmentation dodajesz pojedyncze osoby do istniejącego zespołu. Dedykowany zespół to kompletna, dobrana całość pracująca nad wspólnym celem."
+      }
+    ]
+  },
+  "en": {
+    "navLabel": "Dedicated development teams",
+    "metaTitle": "Dedicated development team from Poland | Jelly Labs",
+    "metaDescription": "A dedicated development team built for your project: developers, QA, DevOps and a tech lead. Nearshore from Poland, flexible scale, clear ownership.",
+    "eyebrow": "DEDICATED TEAMS",
+    "title": "A dedicated development team, built around your project",
+    "intro": "When one person is not enough, we assemble a team: developers, testers, DevOps and a tech lead who work together on your product and scale with your needs.",
+    "sections": [
+      {
+        "heading": "When to choose a dedicated team",
+        "body": "A dedicated team fits when you start a new product or module, take over a system from another vendor, or need several roles at once without time to build a team from scratch.\n\nUnlike individual specialists, the team works as a unit from day one: agreed ways of working, clear responsibilities and one point of contact."
+      },
+      {
+        "heading": "How we build the team",
+        "body": "We start with goals and constraints: scope, deadlines, technology and how much you want to manage yourself. Then we propose the roles and the line-up.\n\nEach person is verified individually, and the line-up is chosen so skills complement each other. The team can work in your processes or with our tech lead."
+      },
+      {
+        "heading": "A scale that adapts",
+        "body": "A team is not fixed forever. We add roles when the project speeds up and shrink the line-up when it moves into maintenance, without starting over."
+      }
+    ],
+    "highlightsTitle": "What you get",
+    "highlights": [
+      "a team chosen for the goal, not for whoever is free,",
+      "complementary roles: dev, QA, DevOps, lead,",
+      "one point of contact on our side,",
+      "flexible line-up changes over time,",
+      "transparency: you know who works on what."
+    ],
+    "faq": [
+      {
+        "q": "How big can the team be?",
+        "a": "From two or three people to larger line-ups. Size depends on scope and the pace you need."
+      },
+      {
+        "q": "Who manages the team?",
+        "a": "You decide. The team can work under your product owner and processes, or with a tech lead we provide."
+      },
+      {
+        "q": "Can the team take over a project from another vendor?",
+        "a": "Yes. We start with a review of the code, documentation and environments so the handover is safe."
+      },
+      {
+        "q": "How is this different from staff augmentation?",
+        "a": "Staff augmentation adds individuals to an existing team. A dedicated team is a complete, matched unit working towards a shared goal."
+      }
+    ]
+  }
+}
