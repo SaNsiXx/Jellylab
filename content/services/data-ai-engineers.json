@@ -102,5 +102,53 @@
         "a": "Yes. Candidates always meet your team, and the decision is yours."
       }
     ]
+  },
+  "de": {
+    "navLabel": "Data- und KI-Spezialisten",
+    "metaTitle": "Data Engineers und KI-Spezialisten aus Polen | Jelly Labs",
+    "metaDescription": "Geprüfte Data Engineers, ML- und KI-Spezialisten aus Polen für Ihr Team: Datenpipelines, Analytics, LLMs, MLOps. Nearshoring in Ihrer Zeitzone.",
+    "eyebrow": "DATA / KI",
+    "title": "Data Engineers und KI-Spezialisten, die bis in die Produktion liefern",
+    "intro": "Die Daten sind da, aber niemand vertraut ihnen? Der KI-Pilot funktioniert in der Demo, aber nicht im Produkt? Wir stellen Data Engineers, ML- und KI-Spezialisten, die Lösungen für den Alltag bauen.",
+    "sections": [
+      {
+        "heading": "Woran unsere Data- und KI-Spezialisten arbeiten",
+        "body": "Aufbau und Betrieb von Datenpipelines, Data Warehouses und Datenplattformen, Datenaufbereitung für Analytics, Deployment von ML-Modellen und die Integration großer Sprachmodelle (LLMs) in Ihre Produkte und Prozesse.\n\nWir legen Wert auf das, was nach dem Prototyp kommt: Monitoring, Datenqualität, Kosten und Sicherheit."
+      },
+      {
+        "heading": "Wie wir Data- und KI-Spezialisten prüfen",
+        "body": "Wir sprechen über Projekte, die jemand in Produktion gebracht hat, über Datenqualität, Grenzen von Modellen und darüber, wie Ergebnisse für Nicht-Techniker erklärt werden."
+      },
+      {
+        "heading": "So arbeiten wir",
+        "body": "Wir beginnen mit einem Gespräch über Projekt, Stack und das Team, in das die Person einsteigt. Sie erhalten eine kurze Liste geprüfter Kandidaten mit Begründung und bestätigter Verfügbarkeit, und nach dem Start bleiben wir mit beiden Seiten in Kontakt.\n\nDie Person kann Ihr Team per Staff Augmentation verstärken oder Teil eines dedizierten Teams werden."
+      }
+    ],
+    "highlightsTitle": "Typische Technologien",
+    "highlights": [
+      "Python, SQL, Spark, dbt,",
+      "Airflow, Databricks, Snowflake, BigQuery,",
+      "Azure Data Factory, AWS Glue,",
+      "PyTorch, scikit-learn, MLflow,",
+      "LLMs, RAG, Vektordatenbanken."
+    ],
+    "faq": [
+      {
+        "q": "Helfen Sie bei der Einführung von KI im Unternehmen?",
+        "a": "Wir stellen Spezialisten, die Sprachmodelle mit Ihren Systemen und Daten verbinden, mit Blick auf Kosten, Sicherheit und DSGVO."
+      },
+      {
+        "q": "Data Engineer oder Data Scientist?",
+        "a": "Ein Data Engineer baut Infrastruktur und Datenfluss, ein Data Scientist entwickelt Modelle und Analysen. Wir helfen Ihnen zu entscheiden, wen Sie zuerst brauchen."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
+      }
+    ]
   }
 }

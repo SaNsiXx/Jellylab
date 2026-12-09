@@ -102,5 +102,53 @@
         "a": "Yes. Candidates always meet your team, and the decision is yours."
       }
     ]
+  },
+  "de": {
+    "navLabel": "DevOps- und Cloud-Engineers",
+    "metaTitle": "DevOps Engineer und Cloud Engineer aus Polen | Jelly Labs",
+    "metaDescription": "Geprüfte DevOps- und Cloud-Engineers aus Polen für Ihr Team: AWS, Azure, GCP, Kubernetes, Terraform, CI/CD. Nearshoring in Ihrer Zeitzone.",
+    "eyebrow": "DEVOPS / CLOUD",
+    "title": "DevOps- und Cloud-Engineers, die vereinfachen statt verkomplizieren",
+    "intro": "Langsame Releases, steigende Cloud-Kosten und eine Infrastruktur, die nur eine Person versteht? Wir stellen DevOps- und Cloud-Engineers, die Umgebungen aufräumen und automatisieren, was sich wiederholt.",
+    "sections": [
+      {
+        "heading": "Woran unsere DevOps-Spezialisten arbeiten",
+        "body": "Aufbau und Betrieb von Infrastruktur auf AWS, Azure und GCP, Infrastructure as Code mit Terraform, Container und Kubernetes, CI/CD-Pipelines, Monitoring und Optimierung der Cloud-Kosten.\n\nWir unterstützen auch Cloud-Migrationen und die Verankerung von Security-Praktiken im Entwicklungsprozess."
+      },
+      {
+        "heading": "Wie wir DevOps-Engineers prüfen",
+        "body": "Wir sprechen über reale Umgebungen: Größenordnung, Incidents, Architekturentscheidungen und Automatisierung. Und wir prüfen, ob jemand Wissen im Team teilt, statt es für sich zu behalten."
+      },
+      {
+        "heading": "So arbeiten wir",
+        "body": "Wir beginnen mit einem Gespräch über Projekt, Stack und das Team, in das die Person einsteigt. Sie erhalten eine kurze Liste geprüfter Kandidaten mit Begründung und bestätigter Verfügbarkeit, und nach dem Start bleiben wir mit beiden Seiten in Kontakt.\n\nDie Person kann Ihr Team per Staff Augmentation verstärken oder Teil eines dedizierten Teams werden."
+      }
+    ],
+    "highlightsTitle": "Typische Technologien",
+    "highlights": [
+      "AWS, Azure, GCP,",
+      "Kubernetes, Docker, Helm,",
+      "Terraform, Ansible, Pulumi,",
+      "GitHub Actions, GitLab CI, Azure DevOps,",
+      "Prometheus, Grafana, Datadog."
+    ],
+    "faq": [
+      {
+        "q": "Unterstützen Sie bei einer Cloud-Migration?",
+        "a": "Ja. Wir wählen dann Spezialisten mit Erfahrung in Migrationen in genau die Cloud, die Sie nutzen oder auswählen."
+      },
+      {
+        "q": "Kann ein DevOps-Engineer mehrere Teams betreuen?",
+        "a": "Ja, das ist ein häufiges Modell. Umfang und Prioritäten vereinbaren wir vor dem Start."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
+      }
+    ]
   }
 }

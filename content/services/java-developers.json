@@ -102,5 +102,53 @@
         "a": "Yes. Candidates always meet your team, and the decision is yours."
       }
     ]
+  },
+  "de": {
+    "navLabel": "Java Entwickler",
+    "metaTitle": "Java Entwickler aus Polen – Spring Boot | Jelly Labs",
+    "metaDescription": "Geprüfte Java-Entwickler aus Polen für Ihr Team: Spring Boot, Microservices, Kafka, Cloud. IT Staff Augmentation in Ihrer Zeitzone.",
+    "eyebrow": "JAVA",
+    "title": "Java Entwickler für Systeme, die laufen müssen",
+    "intro": "Sie entwickeln ein Transaktionssystem, eine Integrationsplattform oder das Backend einer großen Anwendung? Wir stellen geprüfte Java- und Kotlin-Entwickler aus Polen, die sich in komplexen Umgebungen zu Hause fühlen.",
+    "sections": [
+      {
+        "heading": "Woran unsere Java-Spezialisten arbeiten",
+        "body": "Backend-Entwicklung mit Spring Boot, Microservices und eventgetriebene Architektur mit Kafka, Integrationen mit externen Systemen sowie Performance-Optimierung.\n\nWir unterstützen auch Betrieb und Modernisierung großer Systeme, einschließlich der Zerlegung von Monolithen in Services und des Umzugs in die Cloud."
+      },
+      {
+        "heading": "Wie wir Java Entwickler prüfen",
+        "body": "Wir sprechen über Design, Tests, Performance und die Arbeit in großen Codebasen. Entscheidend ist, wie jemand technische Entscheidungen trifft und kommuniziert."
+      },
+      {
+        "heading": "So arbeiten wir",
+        "body": "Wir beginnen mit einem Gespräch über Projekt, Stack und das Team, in das die Person einsteigt. Sie erhalten eine kurze Liste geprüfter Kandidaten mit Begründung und bestätigter Verfügbarkeit, und nach dem Start bleiben wir mit beiden Seiten in Kontakt.\n\nDie Person kann Ihr Team per Staff Augmentation verstärken oder Teil eines dedizierten Teams werden."
+      }
+    ],
+    "highlightsTitle": "Typische Technologien",
+    "highlights": [
+      "Java, Kotlin, Spring Boot, Hibernate,",
+      "Kafka, RabbitMQ, Microservices,",
+      "AWS, GCP, Azure, Kubernetes,",
+      "PostgreSQL, Oracle, MongoDB,",
+      "JUnit, Testcontainers, CI/CD."
+    ],
+    "faq": [
+      {
+        "q": "Stellen Sie Java Entwickler für Projekte im Finanzbereich?",
+        "a": "Ja. Wir suchen dann Personen mit Erfahrung in Systemen mit hohen Anforderungen an Zuverlässigkeit und Sicherheit."
+      },
+      {
+        "q": "Finden Sie Java Entwickler mit Kotlin-Erfahrung?",
+        "a": "Ja. Viele unserer Spezialisten arbeiten mit beiden Sprachen."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
+      }
+    ]
   }
 }

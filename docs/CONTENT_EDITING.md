@@ -79,3 +79,15 @@ Edit them in the content panel: `/keystatic` → **Services & technologies**.
 - **Related pages**: IDs of other service pages, shown as links at the bottom (internal linking helps SEO).
 - New pages appear in `sitemap.xml` automatically. Do not change a page ID after publishing (it is the URL).
 - Only write facts that are true: no invented clients, numbers or guarantees.
+
+## German version (/de)
+
+The site has three languages: EN (`/`), PL (`/pl`) and DE (`/de`). Interface text lives in `messages/{en,pl,de}.json`
+(keep the same keys in all three). In the content panel:
+
+- **Services & technologies**: each page has a "Deutsch" block. If it is empty, `/de` shows the English text.
+- **Job offers**: the DE fields are optional; empty = English text on the German site.
+- **Legal — DE**: Datenschutzerklärung and Cookie-Richtlinie. The Impressum (`/legal-notice`) is built from
+  `lib/legal/entity.ts`; add the management board member's name in `managingDirector` there.
+
+German copy was written for B2B ("Sie"). Ask a native speaker to review it, especially legal pages.

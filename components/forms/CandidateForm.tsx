@@ -13,6 +13,7 @@ import { TextField, SelectField, ChoiceGroup, ConsentCheckbox, Honeypot, ErrorSu
 import { PrivacyNotice, SubmitButton, FormLevelError } from "./FormFooter";
 import { useFormSubmit } from "./useFormSubmit";
 import { useErrorSummary } from "./useErrorSummary";
+import type { Locale } from "@/i18n/routing";
 
 type In = z.input<typeof candidateSchema>;
 type Out = z.output<typeof candidateSchema>;
@@ -29,7 +30,7 @@ export function CandidateFormWithOffer({ offers = {} }: { offers?: Record<string
 export function CandidateForm({ offer }: { offer?: { id: string; title: string } }) {
   const t = useTranslations("forms");
   const tc = useTranslations("cta");
-  const locale = useLocale() as "en" | "pl";
+  const locale = useLocale() as Locale;
   const [done, setDone] = useState(false);
   const [file, setFile] = useState<File | undefined>();
   const {

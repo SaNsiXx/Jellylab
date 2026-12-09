@@ -1,0 +1,611 @@
+{
+  "meta": {
+    "siteName": "Jelly Labs",
+    "homeTitle": "Jelly Labs — IT-Fachkräfte und Entwicklerteams aus Polen",
+    "homeDescription": "Geprüfte Softwareentwickler und flexible Delivery-Teams aus Polen für Unternehmen in Deutschland, Österreich und der Schweiz. Nearshoring ohne Chaos.",
+    "pages": {
+      "solutions": {
+        "title": "Leistungen — IT Staff Augmentation und Nearshoring",
+        "description": "Vom schwer zu findenden Spezialisten bis zum dedizierten Team: Jelly Labs erweitert Ihr Team um IT-Fachkräfte aus Polen, ohne zusätzliches Chaos."
+      },
+      "forDevelopers": {
+        "title": "Für Entwickler — werden Sie Teil der Jelly Crew",
+        "description": "Ein Netzwerk, das auf ehrlicher Kommunikation, passenden Projekten und Respekt für Ihre Zeit aufbaut."
+      },
+      "careers": {
+        "title": "Karriere — aktuelle Stellenangebote",
+        "description": "Aktuelle IT-Stellenangebote von Jelly Labs: Projekte, Tech-Stacks und Kooperationsmodelle. In wenigen Minuten bewerben."
+      },
+      "about": {
+        "title": "Über Jelly Labs",
+        "description": "Flexibel aus Prinzip. Verantwortlich aus Überzeugung. Jelly Labs verbindet starke IT-Fachkräfte mit Unternehmen, die schneller vorankommen wollen, ohne Abstriche bei der Qualität."
+      },
+      "jellyList": {
+        "title": "Tragen Sie sich in die Jelly List ein",
+        "description": "Ihre Tech-Bank. In Ihrem Postfach. Die Jelly List: geprüfte Spezialisten, bestätigte Verfügbarkeit und die Stacks, die diese Woche frei werden."
+      },
+      "contact": {
+        "title": "Kontakt — sagen Sie uns, wen Sie brauchen",
+        "description": "Sie brauchen einen Spezialisten oder ein ganzes Team? Sagen Sie uns, wen Sie suchen. Ein Mensch antwortet Ihnen."
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "description": "Wie Jelly Labs personenbezogene Daten verarbeitet."
+      },
+      "cookies": {
+        "title": "Cookie-Richtlinie",
+        "description": "Wie Jelly Labs Cookies und ähnliche Technologien einsetzt."
+      },
+      "legalNotice": {
+        "title": "Impressum",
+        "description": "Anbieterkennzeichnung der JLTECHNOLOGY sp. z o.o. (Jelly Labs)."
+      }
+    }
+  },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen",
+    "mainNav": "Hauptnavigation",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "home": "Jelly Labs — Startseite",
+    "languageSwitch": "Sprache",
+    "switchTo": "Sprache wechseln",
+    "pauseTicker": "Laufschrift anhalten",
+    "playTicker": "Laufschrift abspielen",
+    "footerNav": "Fußzeilennavigation",
+    "legalNav": "Rechtliches",
+    "external": "(öffnet in einem neuen Tab)"
+  },
+  "nav": {
+    "solutions": "Leistungen",
+    "forDevelopers": "Für Entwickler",
+    "careers": "Karriere",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "cookieSettings": "Cookie-Einstellungen"
+  },
+  "cta": {
+    "getDrop": "ZUR JELLY LIST",
+    "buildCrew": "TEAM ZUSAMMENSTELLEN",
+    "joinCrew": "JELLY CREW BEITRETEN",
+    "joinList": "ZUR JELLY LIST",
+    "exploreSolutions": "LEISTUNGEN ANSEHEN",
+    "tellUs": "SAGEN SIE UNS, WAS SIE BRAUCHEN",
+    "meetJelly": "JELLY KENNENLERNEN",
+    "talkHuman": "MIT EINEM MENSCHEN SPRECHEN",
+    "backHome": "ZURÜCK ZU JELLY LABS",
+    "requestSpecialists": "SPEZIALISTEN ANFRAGEN",
+    "workWithJelly": "MIT JELLY ARBEITEN",
+    "sendSignal": "SIGNAL SENDEN"
+  },
+  "hero": {
+    "eyebrow": "WHO THE F*CK IS JELLY?",
+    "title": "Harte Probleme. Flexible Teams.",
+    "body": "Geprüfte IT-Spezialisten und flexible Teams aus Polen für Unternehmen, die effizient arbeiten müssen.",
+    "devLink": "Sie sind Entwickler? Werden Sie Teil der Jelly Crew",
+    "microcopy": "Aus Polen. Bereit für Europa. Gleiche Zeitzone wie DACH."
+  },
+  "signal": {
+    "items": [
+      "STAFF AUGMENTATION",
+      "DEDIZIERTE TEAMS",
+      "AI & DATA",
+      "CLOUD & DEVOPS",
+      "QA",
+      "ECOMMERCE",
+      "POLEN → DACH → EUROPA"
+    ]
+  },
+  "problem": {
+    "title": "Sie brauchen keine weiteren Lebensläufe. Sie brauchen die richtigen Leute, jetzt.",
+    "body": "Klassische Personalvermittlung erzeugt Rauschen: veraltete Profile, unsichere Verfügbarkeit und zu viele Übergaben. Jelly Labs hält das Signal sauber.",
+    "points": [
+      {
+        "title": "Verfügbarkeit bestätigt",
+        "body": "Wir sagen Ihnen, wer tatsächlich starten kann, nicht wer vor sechs Monaten in einer Datenbank auftauchte."
+      },
+      {
+        "title": "Kompetenzen geprüft",
+        "body": "Fachliche Eignung, Kommunikation und Erwartungen werden vor der Vorstellung geprüft."
+      },
+      {
+        "title": "Menschen, die kommunizieren",
+        "body": "Kein Abtauchen. Kein Profiltheater. Klares Feedback vom ersten Gespräch bis zur Lieferung."
+      }
+    ]
+  },
+  "solutions": {
+    "eyebrow": "WAS WIR TUN",
+    "title": "Mehr Kompetenz, ohne mehr Chaos.",
+    "cards": [
+      {
+        "title": "Staff Augmentation",
+        "body": "Erweitern Sie Ihr Team um Spezialisten, die zu Ihrem Stack, Ihrem Arbeitsmodell und Ihrem Zeitplan passen."
+      },
+      {
+        "title": "Dedizierte Delivery-Teams",
+        "body": "Bauen Sie ein fokussiertes, cross-funktionales Team mit klarer Verantwortung und Raum zum Wachsen auf."
+      },
+      {
+        "title": "Schwer zu findende Spezialisten",
+        "body": "Erfahrene Tech Leads, Cloud- und DevOps-Engineers, AI-/Data-Spezialisten, QA-Experten und eCommerce-Talente."
+      }
+    ],
+    "techLine": [
+      "React",
+      ".NET",
+      "Java",
+      "Python",
+      "DevOps",
+      "AWS",
+      "Azure",
+      "AI/LLM",
+      "Data",
+      "QA",
+      "Magento"
+    ]
+  },
+  "process": {
+    "eyebrow": "KEIN THEATER. VIER SCHRITTE.",
+    "title": "Vom Stillstand zur Umsetzung.",
+    "steps": [
+      {
+        "title": "Sagen Sie uns, was blockiert.",
+        "body": "Ziel, Stack, Teamkontext, Zeitplan und kommerzielle Rahmenbedingungen."
+      },
+      {
+        "title": "Lernen Sie geprüfte Leute kennen.",
+        "body": "Sie erhalten eine kurze, relevante Auswahl statt eines Stapels zufälliger Lebensläufe."
+      },
+      {
+        "title": "Klein starten. Skalieren, wenn es passt.",
+        "body": "Gespräche führen, auswählen, onboarden. Das Team wächst mit Ihren Anforderungen."
+      },
+      {
+        "title": "Wir bleiben verantwortlich.",
+        "body": "Wir bleiben auch nach dem Start präsent und klären Feedback, bevor daraus Reibung wird."
+      }
+    ]
+  },
+  "drop": {
+    "eyebrow": "THE JELLY SIGNAL",
+    "title": "Ihre Tech-Bank. In Ihrem Postfach.",
+    "body": "Die Jelly List: ein kompaktes Update zu geprüften Spezialisten, bestätigter Verfügbarkeit und den Stacks, die diese Woche frei werden.",
+    "listTitle": "Sie erhalten:",
+    "list": [
+      "aktuelle Verfügbarkeiten,",
+      "frühen Zugang zu ausgewählten Profilen,",
+      "praxisnahe Signale vom Staff-Augmentation-Markt,",
+      "Einladungen und gelegentliche Jelly-Überraschungen."
+    ],
+    "microcopy": "Kein Spam. Abmeldung mit einem Klick."
+  },
+  "crew": {
+    "eyebrow": "JELLY CREW",
+    "title": "Großartige Leute verdienen Projekte, die Sinn ergeben.",
+    "body": "Wir bauen ein Netzwerk für Spezialisten, denen faire Stundensätze, klare Erwartungen, nützliches Feedback und passende Aufgaben wichtig sind.",
+    "kicker": "Sie bringen das Handwerk. Wir bringen Signal, Kontext und echte Gespräche."
+  },
+  "values": {
+    "title": "Bewusst anders gebaut.",
+    "items": [
+      {
+        "title": "Wahrheit statt Theater",
+        "body": "Wenn wir nicht die richtige Person haben, sagen wir es."
+      },
+      {
+        "title": "Menschen statt Profile",
+        "body": "Ein Stack ist keine Persönlichkeit. Ein Lebenslauf ist kein Team-Fit."
+      },
+      {
+        "title": "Tempo mit Standards",
+        "body": "Schnell muss nicht zufällig bedeuten."
+      },
+      {
+        "title": "Partnerschaft nach dem Start",
+        "body": "Die Arbeit beginnt mit der Vertragsunterzeichnung, sie endet nicht dort."
+      }
+    ]
+  },
+  "about": {
+    "title": "Who the f*ck is Jelly?",
+    "paragraphs": [
+      "Jelly Labs wurde von Menschen gegründet, die jahrelang in Softwareentwicklung, Recruiting und Staff Augmentation gearbeitet haben. Wir haben gesehen, was passiert, wenn der Vertrieb zu viel verspricht, Recruiting ohne Kontext arbeitet und großartige Engineers zu Zeilen in einer Tabelle werden.",
+      "Also haben wir ein einfacheres Modell gebaut: weniger Ebenen, stärkere Beziehungen und ein aktueller Blick darauf, wer wirklich bereit ist zu helfen."
+    ],
+    "signoff": "Flexibel aus Prinzip. Verantwortlich aus Überzeugung."
+  },
+  "proof": {
+    "eyebrow": "PROOF",
+    "title": "Märkte, | mit denen wir arbeiten.",
+    "markets": [
+      "Polen",
+      "DACH",
+      "Vereinigtes Königreich",
+      "Europa",
+      "International"
+    ],
+    "placeholderTitle": "Fallstudie — Inhalt vor dem Launch erforderlich",
+    "placeholderBody": "Nur mit Zustimmung des Kunden und bestätigten Nachweisen veröffentlichen (caseStudy.permissionConfirmed, results[].evidenceConfirmed).",
+    "placeholderNote": "Platzhalter: nur in Entwicklungs- und Vorschau-Builds sichtbar."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "Was ist Staff Augmentation?",
+        "a": "Ein flexibler Weg, Ihr bestehendes Team um externe Spezialisten zu erweitern, während Produkt- und Lieferverantwortung bei Ihnen bleiben."
+      },
+      {
+        "q": "Wie schnell kann jemand starten?",
+        "a": "Das hängt von der Rolle und Ihrem Auswahlprozess ab. Der Jelly Drop zeigt Personen, deren Verfügbarkeit kürzlich bestätigt wurde."
+      },
+      {
+        "q": "Wie prüfen Sie die Spezialisten?",
+        "a": "Vor der Vorstellung eines Profils prüfen wir Erfahrung, fachliche Eignung, Kommunikation, Erwartungen und Verfügbarkeit. Den technischen Prozess passen wir an Ihre Rolle an."
+      },
+      {
+        "q": "Können Sie ein komplettes Team aufbauen?",
+        "a": "Ja. Wir stellen dedizierte oder gemischte Teams aus Entwicklung, QA, Cloud/DevOps, Data/AI und eCommerce zusammen."
+      },
+      {
+        "q": "Wo sitzen Ihre Spezialisten?",
+        "a": "Unser Kernnetzwerk sitzt in Polen und Mitteleuropa, in derselben Zeitzone wie Deutschland, Österreich und die Schweiz, und arbeitet remote mit Kunden in ganz Europa."
+      },
+      {
+        "q": "Was passiert, wenn es nicht passt?",
+        "a": "Vor Beginn der Zusammenarbeit vereinbaren wir einen transparenten Feedback- und Ersatzprozess."
+      },
+      {
+        "q": "Arbeiten Sie mit Softwarehäusern?",
+        "a": "Ja. Softwarehäuser gehören zu unseren wichtigsten Partnern. Wir unterstützen bei Lastspitzen, Nischenkompetenzen, dringenden Lücken und langfristiger Teamerweiterung."
+      }
+    ]
+  },
+  "final": {
+    "title": "Bereit, Ihr Team | flexibler zu machen?",
+    "body": "Tragen Sie sich in die Jelly List ein oder sagen Sie uns, wen Sie brauchen."
+  },
+  "footer": {
+    "tagline": "Geprüfte IT-Talente und flexible Delivery-Teams.",
+    "legal": {
+      "privacy": "Datenschutzerklärung",
+      "cookies": "Cookie-Richtlinie",
+      "legalNotice": "Impressum"
+    },
+    "companyLabel": "Unternehmen",
+    "claim": "People. Solutions. Impact.",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "notFound": {
+    "title": "Dieses Jelly ist entwischt.",
+    "body": "Die Seite ist weg, das Team nicht."
+  },
+  "solutionsPage": {
+    "title": "Die Leute, die Ihr Projekt braucht. Die Flexibilität, die Ihr Geschäft braucht.",
+    "intro": "Vom schwer zu findenden Spezialisten bis zum dedizierten Team: Jelly Labs erweitert Ihre Kapazität, ohne eine weitere Ebene Chaos zu schaffen.",
+    "staffAug": {
+      "title": "Staff Augmentation",
+      "body": "Erweitern Sie Ihr bestehendes Team um Spezialisten, die zu Ihrer Technologie, Ihrem Arbeitsmodell und Ihrem Projektkontext passen.",
+      "list": [
+        "temporäre Lastspitzen,",
+        "langfristige Teamerweiterung,",
+        "dedizierte Teams,",
+        "Tech Leadership & Beratung,",
+        "ein breites Technologiespektrum."
+      ]
+    },
+    "capabilitiesTitle": "Kompetenzbereiche",
+    "capabilities": [
+      {
+        "area": "Frontend",
+        "stack": "React, Angular, Vue"
+      },
+      {
+        "area": "Backend",
+        "stack": ".NET, Java, Python, Node.js"
+      },
+      {
+        "area": "Cloud & DevOps",
+        "stack": "AWS, Azure, GCP, Kubernetes, CI/CD"
+      },
+      {
+        "area": "AI & Data",
+        "stack": "LLM, ML, Data Engineering, Analytics"
+      },
+      {
+        "area": "Qualität",
+        "stack": "Manuelles Testen, Automatisierung, Performance"
+      },
+      {
+        "area": "eCommerce",
+        "stack": "Magento, Composable Commerce, Integrationen"
+      }
+    ]
+  },
+  "devPage": {
+    "eyebrow": "JELLY CREW",
+    "title": "Sie sind mehr als eine Ressource.",
+    "intro": "Ein Netzwerk, das auf ehrlicher Kommunikation, passenden Projekten und Respekt für Ihre Zeit aufbaut.",
+    "expectTitle": "Was Sie erwarten können",
+    "expect": [
+      "Projektkontext vor den Gesprächen,",
+      "einen klaren Stundensatz und ein klares Kooperationsmodell,",
+      "keine Weitergabe Ihres Profils ohne Zustimmung,",
+      "Feedback,",
+      "Angebote, die zu Ihrer Erfahrung passen."
+    ],
+    "formTitle": "Jelly Crew beitreten",
+    "faqTitle": "FAQ",
+    "faq": [
+      {
+        "q": "Schicken Sie meinen Lebenslauf ohne Rückfrage weiter?",
+        "a": "Nein. Ihr Profil wird nur für ein mit Ihnen abgestimmtes Angebot geteilt."
+      },
+      {
+        "q": "Arbeiten Sie nur mit B2B-Verträgen?",
+        "a": "Unser Hauptmodell ist B2B, die mögliche Vertragsform hängt aber vom Projekt und Land ab."
+      },
+      {
+        "q": "Muss ich sofort verfügbar sein?",
+        "a": "Nein. Nennen Sie uns Ihre realistische Verfügbarkeit, und wir halten die Information aktuell."
+      }
+    ]
+  },
+  "careersPage": {
+    "eyebrow": "KARRIERE",
+    "title": "Aktuelle | Stellenangebote.",
+    "intro": "Projekte, für die wir gerade suchen. Wählen Sie ein Angebot und bewerben Sie sich in wenigen Minuten — ein Mensch meldet sich bei Ihnen.",
+    "listLabel": "Stellenangebote",
+    "sampleBadge": "Beispielangebot — Platzhalter",
+    "contract": "Vertrag",
+    "workModel": "Ort / Arbeitsmodell",
+    "rate": "Stundensatz",
+    "posted": "Veröffentlicht",
+    "stack": "Tech-Stack",
+    "apply": "BEWERBEN",
+    "noMatch": "Gerade nichts Passendes dabei? Treten Sie der Jelly Crew bei, und wir melden uns, wenn etwas passt.",
+    "emptyTitle": "Derzeit keine offenen Angebote.",
+    "emptyBody": "Neue Projekte kommen regelmäßig hinzu. Treten Sie der Jelly Crew bei, und wir melden uns, wenn etwas zu Ihrer Erfahrung passt."
+  },
+  "aboutPage": {
+    "title": "Flexibel aus Prinzip. Verantwortlich aus Überzeugung.",
+    "paragraphs": [
+      "Jelly Labs verbindet starke IT-Fachkräfte mit Unternehmen, die schneller vorankommen wollen, ohne Abstriche bei der Qualität.",
+      "Wir kennen den Staff-Augmentation-Markt von innen: Vertrieb, Recruiting, Delivery und die unbequemen Gespräche, die darüber entscheiden, ob eine Partnerschaft wirklich funktioniert.",
+      "Wir haben Jelly Labs gegründet, weil der Markt keine weitere Lebenslauf-Weiterleitungsmaschine braucht. Er braucht besseren Kontext, aktuelle Informationen und Menschen, die auch nach der Vorstellung verantwortlich bleiben."
+    ],
+    "manifestoTitle": "Markenmanifest",
+    "manifesto": [
+      "Starre Strukturen brechen. Gute Teams passen sich an.",
+      "Das heißt nicht, dass Standards verschwinden. Es heißt, dass die richtigen Menschen, Informationen und Entscheidungen ohne unnötige Reibung vorankommen."
+    ],
+    "manifestoEnd": "Das ist Jelly.",
+    "location": "Polen / Europa / remote",
+    "teamTitle": "Gründer & Team",
+    "teamPlaceholder": "Teamprofile — Inhalt vor dem Launch erforderlich (teamMember-Einträge mit Foto, Rolle und Bio; Veröffentlichung nur mit Zustimmung).",
+    "contactTitle": "Kontakt aufnehmen",
+    "contactBody": "Sie haben eine Frage, suchen einen Spezialisten oder möchten der Jelly Crew beitreten? Schreiben Sie uns — ein Mensch antwortet."
+  },
+  "jellyListPage": {
+    "formTitle": "Zur Jelly List",
+    "checkTitle": "Noch ein Schritt.",
+    "checkBody": "Wir haben Ihnen einen Bestätigungslink geschickt. Klicken Sie darauf, um Ihre E-Mail-Adresse zu bestätigen, und wir senden Ihnen den aktuellen Jelly Drop.",
+    "checkHint": "Nichts angekommen? Prüfen Sie den Spam- oder Werbeordner. Der Link ist 7 Tage gültig.",
+    "confirmTitle": "Bestätigen Sie Ihre E-Mail-Adresse.",
+    "confirmBody": "Ein Klick, und Sie stehen auf der Jelly List.",
+    "confirmButton": "E-MAIL BESTÄTIGEN",
+    "confirmedTitle": "Sie stehen auf der Jelly List.",
+    "confirmedBody": "Ihre E-Mail-Adresse ist bestätigt. Der aktuelle Jelly Drop ist auf dem Weg in Ihr Postfach.",
+    "invalidTitle": "Dieser Link ist abgelaufen oder ungültig.",
+    "invalidBody": "Bestätigungslinks sind 7 Tage gültig. Melden Sie sich erneut an, und wir senden Ihnen einen neuen."
+  },
+  "contactPage": {
+    "title": "Sagen Sie uns, | wen Sie brauchen.",
+    "tabs": {
+      "label": "Was brauchen Sie?",
+      "crew": "Team zusammenstellen",
+      "contact": "Allgemeine Frage"
+    },
+    "altTitle": "Lieber ein anderer Kanal?",
+    "email": "E-Mail",
+    "linkedin": "LinkedIn"
+  },
+  "forms": {
+    "required": "Pflichtfeld",
+    "optional": "optional",
+    "submitting": "Wird gesendet…",
+    "errorSummary": "Bitte korrigieren Sie {count, plural, one {# Feld} other {# Felder}} vor dem Absenden:",
+    "honeypot": "Dieses Feld bitte leer lassen",
+    "fields": {
+      "firstName": "Vorname",
+      "lastName": "Nachname",
+      "fullName": "Vor- und Nachname",
+      "company": "Unternehmen",
+      "role": "Position",
+      "businessEmail": "Geschäftliche E-Mail",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "needs": "Was brauchen Sie?",
+      "whoYouNeed": "Sagen Sie uns, wen Sie brauchen",
+      "timeline": "Zeitrahmen",
+      "interest": "Interesse an",
+      "preferredContact": "Bevorzugter Kontakt",
+      "seniority": "Seniorität",
+      "workModel": "Arbeitsmodell",
+      "message": "Nachricht",
+      "location": "Standort",
+      "linkedin": "URL Ihres LinkedIn-Profils",
+      "cv": "Lebenslauf",
+      "mainRole": "Hauptrolle",
+      "english": "Englisch",
+      "availability": "Verfügbarkeit",
+      "rate": "Gewünschter Stundensatz",
+      "contractType": "Kooperationsmodell",
+      "offer": "Bewerbung für"
+    },
+    "hints": {
+      "whoYouNeed": "z. B. 2× Senior React für 6 Monate, remote, Start nächsten Monat.",
+      "phone": "Mit Ländervorwahl, z. B. +49.",
+      "linkedinOrCv": "LinkedIn-URL angeben oder Lebenslauf anhängen (mindestens eines davon).",
+      "cv": "PDF oder DOCX, bis 5 MB.",
+      "rate": "Optional, z. B. netto pro Stunde oder Monat, mit Währung."
+    },
+    "options": {
+      "needs": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "devops_cloud": "DevOps & Cloud",
+        "data_ai": "Data & AI",
+        "qa": "QA",
+        "ecommerce": "eCommerce",
+        "dedicated_team": "Dediziertes Team",
+        "not_sure": "Noch unklar"
+      },
+      "timeline": {
+        "immediately": "Sofort",
+        "2_4_weeks": "2–4 Wochen",
+        "1_3_months": "1–3 Monate",
+        "exploring": "Wir sondieren nur"
+      },
+      "interest": {
+        "jelly_drop": "Jelly Drop",
+        "jelly_signal": "The Jelly Signal",
+        "both": "Beides"
+      },
+      "preferredContact": {
+        "email": "E-Mail",
+        "phone": "Telefon"
+      },
+      "seniority": {
+        "junior": "Junior",
+        "mid": "Mid",
+        "senior": "Senior",
+        "lead": "Lead",
+        "architect": "Architekt"
+      },
+      "workModel": {
+        "remote": "Remote",
+        "hybrid": "Hybrid",
+        "onsite": "Vor Ort"
+      },
+      "mainRole": {
+        "frontend": "Frontend",
+        "backend": "Backend",
+        "fullstack": "Full-Stack",
+        "mobile": "Mobile",
+        "devops_cloud": "DevOps & Cloud",
+        "data_ai": "Data & AI",
+        "qa": "QA / Automatisierung",
+        "ecommerce": "eCommerce",
+        "tech_lead": "Tech Lead / Architekt",
+        "other": "Sonstiges"
+      },
+      "english": {
+        "b1": "B1",
+        "b2": "B2",
+        "c1": "C1",
+        "c2": "C2 / Muttersprache"
+      },
+      "availability": {
+        "immediate": "Sofort",
+        "2_weeks": "In 2 Wochen",
+        "1_month": "In 1 Monat",
+        "later": "Später — behalten Sie mich im Blick",
+        "other": "Sonstiges"
+      },
+      "contractType": {
+        "b2b": "B2B",
+        "employment": "Arbeitsvertrag",
+        "open": "Beides möglich"
+      }
+    },
+    "select": "Bitte wählen…",
+    "errors": {
+      "required": "Dieses Feld ist ein Pflichtfeld.",
+      "email": "Geben Sie eine gültige E-Mail-Adresse ein, z. B. name@firma.de.",
+      "phone": "Geben Sie eine gültige Telefonnummer mit Ländervorwahl ein, z. B. +49 151 00000000.",
+      "phoneRequired": "Geben Sie eine Telefonnummer an oder wählen Sie E-Mail als bevorzugten Kontakt.",
+      "url": "Geben Sie eine vollständige URL ein, die mit https:// beginnt.",
+      "linkedin": "Geben Sie eine LinkedIn-Profil-URL ein, z. B. https://www.linkedin.com/in/ihr-name.",
+      "linkedinOrCv": "Geben Sie eine LinkedIn-URL an oder hängen Sie einen Lebenslauf an.",
+      "minItems": "Wählen Sie mindestens eine Option.",
+      "tooShort": "Bitte etwas ausführlicher.",
+      "tooLong": "Bitte kürzen Sie den Text.",
+      "consentRequired": "Wir benötigen diese Einwilligung, um Ihre Anfrage zu bearbeiten.",
+      "fileType": "Laden Sie eine PDF- oder DOCX-Datei hoch.",
+      "fileSize": "Die Datei ist größer als 5 MB.",
+      "cvUnavailable": "Der Upload von Lebensläufen ist vorübergehend nicht verfügbar. Bitte geben Sie stattdessen Ihre LinkedIn-URL an.",
+      "rateLimited": "Zu viele Versuche. Bitte warten Sie einige Minuten und versuchen Sie es erneut.",
+      "server": "Bei uns ist etwas schiefgelaufen. Ihre Daten sind nicht verloren — bitte versuchen Sie es erneut oder schreiben Sie uns eine E-Mail.",
+      "network": "Der Server ist nicht erreichbar. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+    },
+    "consents": {
+      "groupLabel": "Einwilligungen",
+      "notice": "Verantwortlicher für Ihre personenbezogenen Daten ist {controller}. Informationen zu Zwecken, Rechtsgrundlagen, Speicherfristen und Ihren Rechten finden Sie in der Datenschutzerklärung.",
+      "privacyLink": "Datenschutzerklärung",
+      "marketingOptionalNote": "Marketing-Einwilligungen sind freiwillig und haben keinen Einfluss auf Ihre Anfrage."
+    },
+    "success": {
+      "crewTitle": "Signal empfangen.",
+      "crewBody": "Ein Mensch von Jelly Labs antwortet innerhalb eines Werktags mit Rückfragen oder einer ersten Einschätzung, wer helfen könnte.",
+      "contactTitle": "Nachricht empfangen.",
+      "contactBody": "Vielen Dank. Ein Mensch meldet sich in Kürze bei Ihnen.",
+      "candidateTitle": "Willkommen in der Jelly Crew Pipeline.",
+      "candidateBody": "Wir sehen uns Ihr Profil an und melden uns für ein echtes Gespräch. Wir teilen Ihr Profil niemals ohne vorherige Rückfrage.",
+      "doiNote": "Sie haben auch Marketing-E-Mails angefordert — bitte bestätigen Sie dies in Ihrem Postfach.",
+      "again": "Weitere Nachricht senden"
+    }
+  },
+  "consentBanner": {
+    "title": "Cookies, ganz ehrlich.",
+    "body": "Wir verwenden notwendige Cookies, damit diese Website funktioniert. Mit Ihrer Erlaubnis möchten wir außerdem Analyse- und Marketing-Cookies (Google Analytics, LinkedIn) nutzen, um zu verstehen, was funktioniert. Sie können Ihre Wahl jederzeit ändern.",
+    "acceptAll": "Alle akzeptieren",
+    "rejectAll": "Nicht notwendige ablehnen",
+    "settings": "Einstellungen",
+    "save": "Auswahl speichern",
+    "essential": "Notwendig",
+    "essentialBody": "Erforderlich, damit Website und Formulare funktionieren. Immer aktiv.",
+    "analytics": "Analyse",
+    "analyticsBody": "Nutzungsstatistiken (Google Analytics 4).",
+    "marketing": "Marketing",
+    "marketingBody": "Messung von Kampagnenergebnissen (LinkedIn Insight Tag).",
+    "policy": "Cookie-Richtlinie"
+  },
+  "emails": {
+    "doiSubject": "Bestätigen Sie Ihre E-Mail-Adresse — Jelly Labs",
+    "doiHeading": "Noch ein Schritt.",
+    "doiBody": "Bestätigen Sie Ihre E-Mail-Adresse, um der Jelly List beizutreten und den aktuellen Jelly Drop zu erhalten.",
+    "doiButton": "E-Mail bestätigen",
+    "doiIgnore": "Wenn Sie dies nicht angefordert haben, ignorieren Sie diese E-Mail — es passiert nichts.",
+    "doiFooter": "Jelly Labs · People. Solutions. Impact."
+  },
+  "legal": {
+    "draftBanner": "ENTWURF — nur Struktur, keine Rechtsberatung. Muss vor der Veröffentlichung juristisch geprüft und freigegeben werden.",
+    "lastUpdated": "Zuletzt aktualisiert"
+  },
+  "servicesPage": {
+    "allServices": "Alle Leistungen",
+    "faqTitle": "FAQ",
+    "relatedTitle": "Verwandte Leistungen",
+    "listTitle": "Leistungen",
+    "listIntro": "Kooperationsmodelle und die Technologien, für die wir am häufigsten Spezialisten stellen.",
+    "servicesLabel": "Kooperationsmodelle",
+    "technologiesLabel": "Technologien"
+  },
+  "legalNotice": {
+    "title": "Impressum",
+    "provider": "Anbieter",
+    "register": "Registereintrag",
+    "registerValue": "Polnisches Landesgerichtsregister (KRS), Nr. {krs}, Amtsgericht Krakau-Śródmieście (Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie), XII. Handelsabteilung des Landesgerichtsregisters",
+    "taxIds": "Steuerliche Angaben",
+    "capital": "Stammkapital",
+    "capitalValue": "50.000,00 PLN",
+    "representedBy": "Vertreten durch",
+    "representedValue": "den Vorstand (Vorstandsvorsitzender / Geschäftsführer), jedes Mitglied einzelvertretungsberechtigt",
+    "contact": "Kontakt",
+    "responsible": "Verantwortlich für den Inhalt",
+    "disputeTitle": "Verbraucherstreitbeilegung",
+    "disputeBody": "Unsere Leistungen richten sich an Unternehmen. Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+  }
+}

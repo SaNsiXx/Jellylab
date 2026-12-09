@@ -1,7 +1,7 @@
 {
   "meta": {
     "siteName": "Jelly Labs",
-    "homeTitle": "Jelly Labs — Trudne problemy. Elastyczne zespoły.",
+    "homeTitle": "Jelly Labs — outsourcing programistów i zespoły IT",
     "homeDescription": "Zweryfikowani specjaliści IT i elastyczne zespoły dla firm, które muszą działać teraz. Z Polski. Gotowi na Europę.",
     "pages": {
       "solutions": {
@@ -35,6 +35,10 @@
       "cookies": {
         "title": "Polityka cookies",
         "description": "Jak Jelly Labs korzysta z plików cookies i podobnych technologii."
+      },
+      "legalNotice": {
+        "title": "Nota prawna",
+        "description": "Dane prawne JLTECHNOLOGY sp. z o.o. (Jelly Labs)."
       }
     }
   },
@@ -266,7 +270,8 @@
     "tagline": "Zweryfikowani specjaliści IT i elastyczne zespoły.",
     "legal": {
       "privacy": "Polityka prywatności",
-      "cookies": "Cookies"
+      "cookies": "Cookies",
+      "legalNotice": "Nota prawna"
     },
     "companyLabel": "Spółka",
     "claim": "People. Solutions. Impact.",
@@ -587,5 +592,20 @@
     "listIntro": "Modele współpracy i technologie, w których najczęściej dostarczamy specjalistów.",
     "servicesLabel": "Modele współpracy",
     "technologiesLabel": "Technologie"
+  },
+  "legalNotice": {
+    "title": "Nota prawna",
+    "provider": "Usługodawca",
+    "register": "Rejestr",
+    "registerValue": "Krajowy Rejestr Sądowy, KRS {krs}, Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XII Wydział Gospodarczy Krajowego Rejestru Sądowego",
+    "taxIds": "Dane podatkowe",
+    "capital": "Kapitał zakładowy",
+    "capitalValue": "50 000,00 zł",
+    "representedBy": "Reprezentacja",
+    "representedValue": "Zarząd (Prezes Zarządu); każdy członek zarządu samodzielnie",
+    "contact": "Kontakt",
+    "responsible": "Odpowiedzialny za treść",
+    "disputeTitle": "Rozstrzyganie sporów konsumenckich",
+    "disputeBody": "Nasze usługi są skierowane do przedsiębiorców. Nie uczestniczymy w pozasądowym rozstrzyganiu sporów konsumenckich."
   }
 }

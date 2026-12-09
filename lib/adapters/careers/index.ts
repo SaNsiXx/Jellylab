@@ -1,6 +1,7 @@
 import "server-only";
 import { readdir, readFile } from "node:fs/promises";
 import path from "node:path";
+import type { Locale } from "@/i18n/routing";
 
 // Job offers for /careers. One JSON file per offer in content/careers/, edited in the content panel
 // (/keystatic → Careers) or by hand. Only `published` offers are shown; `sample` offers (placeholders)
@@ -8,20 +9,27 @@ import path from "node:path";
 
 export type JobOffer = {
   id: string; // file name, used in ?offer=<id>
-  title: { en: string; pl: string };
-  summary: { en: string; pl: string };
+  title: Record<Locale, string>;
+  summary: Record<Locale, string>;
   seniority: "junior" | "mid" | "senior" | "lead" | "architect";
   stack: string[];
   contractType: "b2b" | "employment" | "open";
   workModel: ("remote" | "hybrid" | "onsite")[];
-  location: { en: string; pl: string };
+  location: Record<Locale, string>;
   rate?: string;
   datePosted: string; // YYYY-MM-DD
   validThrough?: string; // YYYY-MM-DD
   sample: boolean;
 };
 
-type OfferFile = Omit<JobOffer, "id" | "sample" | "stack" | "workModel"> & {
+type Text = { en: string; pl: string; de?: string };
+/** German is optional in the content panel; until it is filled in, the English text is shown on /de. */
+const withDe = (t: Text): Record<Locale, string> => ({ en: t.en, pl: t.pl, de: t.de?.trim() || t.en });
+
+type OfferFile = Omit<JobOffer, "id" | "sample" | "stack" | "workModel" | "title" | "summary" | "location"> & {
+  title: Text;
+  summary: Text;
+  location: Text;
   stack?: string[];
   workModel?: JobOffer["workModel"];
   published?: boolean;
@@ -47,13 +55,13 @@ export async function listJobOffers(): Promise<JobOffer[]> {
       if (f.validThrough && f.validThrough < today) return null; // expired offers disappear automatically
       return {
         id: name.replace(/\.json$/, ""),
-        title: f.title,
-        summary: f.summary,
+        title: withDe(f.title),
+        summary: withDe(f.summary),
         seniority: f.seniority,
         stack: f.stack ?? [],
         contractType: f.contractType,
         workModel: f.workModel ?? [],
-        location: f.location,
+        location: withDe(f.location),
         rate: f.rate || undefined,
         datePosted: f.datePosted,
         validThrough: f.validThrough || undefined,

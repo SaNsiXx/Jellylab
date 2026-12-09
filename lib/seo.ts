@@ -20,7 +20,14 @@ export function alternatesFor(locale: string, path: string) {
   };
 }
 
-export type PageKey = "solutions" | "forDevelopers" | "careers" | "about" | "jellyList" | "contact" | "privacy" | "cookies";
+export type PageKey = "solutions" | "forDevelopers" | "careers" | "about" | "jellyList" | "contact" | "privacy" | "cookies" | "legalNotice";
+
+/** Open Graph locale codes; `alternateLocale` lists the other site languages. */
+const OG_LOCALE: Record<Locale, string> = { en: "en_GB", pl: "pl_PL", de: "de_DE" };
+export const ogLocale = (locale: Locale) => ({
+  locale: OG_LOCALE[locale],
+  alternateLocale: routing.locales.filter((l) => l !== locale).map((l) => OG_LOCALE[l]),
+});
 
 /** Generated 1200×630 preview image (app/api/og). Explicit per page so child metadata never drops it. */
 export const ogImage = (title: string, eyebrow?: string) => {
@@ -41,8 +48,7 @@ export async function pageMetadata(locale: Locale, key: PageKey, path: string, o
       title,
       description,
       url: localizedPath(locale, path),
-      locale: locale === "pl" ? "pl_PL" : "en_GB",
-      alternateLocale: locale === "pl" ? ["en_GB"] : ["pl_PL"],
+      ...ogLocale(locale),
       images: [ogImage(title)],
     },
     twitter: { card: "summary_large_image", title, description, images: [ogImage(title).url] },

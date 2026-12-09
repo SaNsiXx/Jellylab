@@ -160,6 +160,20 @@ ok("unknown service is 404", (await page.request.get(`${base}/services/does-not-
 const sitemapXml = await (await page.request.get(`${base}/sitemap.xml`)).text();
 ok("sitemap lists service pages", sitemapXml.includes("/pl/services/java-developers"));
 
+// ── German version ──
+await go(`${base}/de`);
+ok("DE home renders in German", (await page.locator("html").getAttribute("lang")) === "de" && (await page.getByRole("link", { name: "Leistungen" }).first().isVisible()));
+const deHreflang = await page.locator('link[rel="alternate"][hreflang="de"]').getAttribute("href");
+ok("hreflang includes de", !!deHreflang && deHreflang.endsWith("/de"), String(deHreflang));
+await go(`${base}/de/services/java-developers`);
+ok("DE service page has German H1", (await page.locator("h1").innerText()).includes("Java Entwickler"));
+await go(`${base}/de/contact`);
+ok("DE contact form localised", await page.getByRole("button", { name: "SIGNAL SENDEN" }).isVisible());
+await go(`${base}/de/legal-notice`);
+ok("Impressum shows company data", (await page.locator("h1").innerText()).includes("Impressum") && (await page.locator("dl").getByText("0001268658").first().isVisible()));
+await go(`${base}/de/privacy`);
+ok("DE privacy policy is final (no draft banner)", (await page.getByText("ENTWURF").count()) === 0 && (await page.locator("h1").innerText()).includes("Datenschutz"));
+
 // ── PL parity ──
 await go(`${base}/pl/contact`);
 ok("PL contact form localised", await page.getByRole("button", { name: "WYŚLIJ SYGNAŁ" }).isVisible());

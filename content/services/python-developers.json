@@ -102,5 +102,53 @@
         "a": "Yes. Candidates always meet your team, and the decision is yours."
       }
     ]
+  },
+  "de": {
+    "navLabel": "Python Entwickler",
+    "metaTitle": "Python Entwickler aus Polen – Django, FastAPI | Jelly Labs",
+    "metaDescription": "Geprüfte Python-Entwickler aus Polen für Ihr Team: Django, FastAPI, Automatisierung, Daten und KI. Nearshoring in Ihrer Zeitzone.",
+    "eyebrow": "PYTHON",
+    "title": "Python Entwickler vom Backend bis zu Daten und KI",
+    "intro": "Python treibt Webanwendungen, Automatisierung, Datenverarbeitung und KI-Lösungen an. Wir stellen Python Entwickler, die zu dem passen, wofür Sie Python tatsächlich einsetzen.",
+    "sections": [
+      {
+        "heading": "Woran unsere Python-Spezialisten arbeiten",
+        "body": "APIs und Anwendungen mit Django und FastAPI, Prozessautomatisierung, Integrationen, Datenverarbeitung und Services auf Basis von KI-Modellen.\n\nWir wählen Personen mit Erfahrung in Ihrem Bereich, denn ein Python-Webentwickler und ein Python-Data-Engineer sind oft sehr unterschiedliche Profile."
+      },
+      {
+        "heading": "Wie wir Python Entwickler prüfen",
+        "body": "Wir prüfen Codequalität, Tests, API-Design und Ökosystem-Kenntnisse, bei Datenrollen auch die Arbeit mit großen Datenmengen und Pipelines."
+      },
+      {
+        "heading": "So arbeiten wir",
+        "body": "Wir beginnen mit einem Gespräch über Projekt, Stack und das Team, in das die Person einsteigt. Sie erhalten eine kurze Liste geprüfter Kandidaten mit Begründung und bestätigter Verfügbarkeit, und nach dem Start bleiben wir mit beiden Seiten in Kontakt.\n\nDie Person kann Ihr Team per Staff Augmentation verstärken oder Teil eines dedizierten Teams werden."
+      }
+    ],
+    "highlightsTitle": "Typische Technologien",
+    "highlights": [
+      "Python, Django, FastAPI, Flask,",
+      "Celery, Redis, PostgreSQL,",
+      "Pandas, PySpark, Airflow,",
+      "Integration von LLMs,",
+      "AWS, GCP, Docker."
+    ],
+    "faq": [
+      {
+        "q": "Stellen Sie Python Entwickler für KI-Projekte?",
+        "a": "Ja. Für solche Projekte suchen wir Personen mit Erfahrung in Modellintegration und Datenarbeit. Siehe auch unsere Seite zu Data- und KI-Spezialisten."
+      },
+      {
+        "q": "Django oder FastAPI?",
+        "a": "Wir stellen Spezialisten für beide und wählen die Person passend zu dem Framework, das Ihr Team nutzt."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
+      }
+    ]
   }
 }

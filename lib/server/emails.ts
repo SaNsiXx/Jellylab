@@ -2,10 +2,11 @@ import "server-only";
 import { getTranslations } from "next-intl/server";
 import type { DoiEmail, EmailAttachment, OutgoingEmail } from "@/lib/adapters/mailing";
 import type { SubmissionRecord } from "@/lib/adapters/crm/types";
+import type { Locale } from "@/i18n/routing";
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 
-type BrandEmail = { locale: "en" | "pl"; heading: string; body: string; button: string; url: string; note: string; footer: string };
+type BrandEmail = { locale: Locale; heading: string; body: string; button: string; url: string; note: string; footer: string };
 
 /** Minimal, client-safe HTML email (tables + inline styles), dark brand look with a light-mode-safe button. */
 function renderBrandEmail(e: BrandEmail) {
@@ -23,7 +24,7 @@ function renderBrandEmail(e: BrandEmail) {
   return { html, text };
 }
 
-export async function buildDoiEmail(to: string, locale: "en" | "pl", confirmUrl: string): Promise<DoiEmail> {
+export async function buildDoiEmail(to: string, locale: Locale, confirmUrl: string): Promise<DoiEmail> {
   const t = await getTranslations({ locale, namespace: "emails" });
   const { html, text } = renderBrandEmail({ locale, heading: t("doiHeading"), body: t("doiBody"), button: t("doiButton"), url: confirmUrl, note: t("doiIgnore"), footer: t("doiFooter") });
   return { to, locale, confirmUrl, subject: t("doiSubject"), html, text };

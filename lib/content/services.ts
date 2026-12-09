@@ -26,9 +26,16 @@ export type ServicePage = {
   related: string[];
   en: ServiceCopy;
   pl: ServiceCopy;
+  de: ServiceCopy;
 };
 
-type ServiceFile = Omit<ServicePage, "id" | "related" | "order"> & { published?: boolean; related?: string[]; order?: number | null };
+// German copy is optional in the file; until it is written, /de shows the English copy.
+type ServiceFile = Omit<ServicePage, "id" | "related" | "order" | "de"> & {
+  de?: ServiceCopy;
+  published?: boolean;
+  related?: string[];
+  order?: number | null;
+};
 
 const DIR = path.join(process.cwd(), "content", "services");
 
@@ -43,7 +50,7 @@ export async function listServices(): Promise<ServicePage[]> {
     names.map(async (name): Promise<ServicePage | null> => {
       const f = JSON.parse(await readFile(path.join(DIR, name), "utf8")) as ServiceFile;
       if (!f.published) return null;
-      return { id: name.replace(/\.json$/, ""), kind: f.kind, order: f.order ?? 100, related: f.related ?? [], en: f.en, pl: f.pl };
+      return { id: name.replace(/\.json$/, ""), kind: f.kind, order: f.order ?? 100, related: f.related ?? [], en: f.en, pl: f.pl, de: f.de ?? f.en };
     }),
   );
   return pages

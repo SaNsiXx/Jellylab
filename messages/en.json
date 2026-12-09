@@ -1,8 +1,8 @@
 {
   "meta": {
     "siteName": "Jelly Labs",
-    "homeTitle": "Jelly Labs — Hard problems. Fluid teams.",
-    "homeDescription": "Verified software engineers and flexible delivery teams for companies that need to move now. Poland-based. Europe-ready.",
+    "homeTitle": "Jelly Labs — IT staff augmentation & nearshore developers from Poland",
+    "homeDescription": "Verified software engineers and dedicated delivery teams from Poland for companies across Europe. Same time zone, EU contracts, a human on the other end.",
     "pages": {
       "solutions": {
         "title": "Solutions — staff augmentation",
@@ -35,6 +35,10 @@
       "cookies": {
         "title": "Cookie Policy",
         "description": "How Jelly Labs uses cookies and similar technologies."
+      },
+      "legalNotice": {
+        "title": "Legal notice",
+        "description": "Legal information about JLTECHNOLOGY sp. z o.o. (Jelly Labs)."
       }
     }
   },
@@ -266,7 +270,8 @@
     "tagline": "Verified tech talent and flexible delivery teams.",
     "legal": {
       "privacy": "Privacy Policy",
-      "cookies": "Cookie Policy"
+      "cookies": "Cookie Policy",
+      "legalNotice": "Legal notice"
     },
     "companyLabel": "Company",
     "claim": "People. Solutions. Impact.",
@@ -587,5 +592,20 @@
     "listIntro": "Ways to work with us and the technologies we staff most often.",
     "servicesLabel": "How we work",
     "technologiesLabel": "Technologies"
+  },
+  "legalNotice": {
+    "title": "Legal notice",
+    "provider": "Service provider",
+    "register": "Commercial register",
+    "registerValue": "National Court Register (KRS) no. {krs}, kept by the District Court for Kraków-Śródmieście in Kraków, 12th Commercial Division of the National Court Register",
+    "taxIds": "Tax identification",
+    "capital": "Share capital",
+    "capitalValue": "PLN 50,000.00",
+    "representedBy": "Represented by",
+    "representedValue": "the Management Board (President of the Management Board), each member authorised to act alone",
+    "contact": "Contact",
+    "responsible": "Responsible for content",
+    "disputeTitle": "Consumer dispute resolution",
+    "disputeBody": "Our services are aimed at businesses. We are neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board."
   }
 }

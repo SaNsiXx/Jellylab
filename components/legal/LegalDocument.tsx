@@ -5,17 +5,18 @@ import matter from "gray-matter";
 import { getTranslations } from "next-intl/server";
 import { renderMdx } from "./Mdx";
 import { NeonHeadline } from "@/components/ui/NeonHeadline";
+import type { Locale } from "@/i18n/routing";
 
 export type LegalDoc = "privacy" | "cookies";
 
-export async function loadLegal(locale: "en" | "pl", doc: LegalDoc) {
+export async function loadLegal(locale: Locale, doc: LegalDoc) {
   const raw = await readFile(path.join(process.cwd(), "content", "legal", locale, `${doc}.mdx`), "utf8");
   const { data, content } = matter(raw);
   return { title: String(data.title), updatedAt: String(data.updatedAt ?? ""), draft: data.status === "DRAFT", body: content };
 }
 
 /** Legal page renderer. Content lives in content/legal/{locale}/*.mdx so counsel can edit plain text. */
-export async function LegalDocument({ locale, doc, children }: { locale: "en" | "pl"; doc: LegalDoc; children?: React.ReactNode }) {
+export async function LegalDocument({ locale, doc, children }: { locale: Locale; doc: LegalDoc; children?: React.ReactNode }) {
   const t = await getTranslations("legal");
   const d = await loadLegal(locale, doc);
   const content = await renderMdx(d.body);

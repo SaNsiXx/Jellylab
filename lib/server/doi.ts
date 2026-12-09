@@ -2,12 +2,13 @@ import "server-only";
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { env } from "./env";
 import type { DoiPurpose } from "@/lib/adapters/mailing";
+import type { Locale } from "@/i18n/routing";
 
 // Stateless, signed tokens: base64url(payload).base64url(HMAC-SHA256), scoped by purpose (`p`).
 // Double opt-in links are valid 7 days. Confirmation happens via an explicit button press (POST), never on link open,
 // so corporate email link scanners cannot auto-confirm subscriptions.
 
-export type DoiPayload = { id: string; e: string; l: "en" | "pl"; p: DoiPurpose; i?: string; x: number };
+export type DoiPayload = { id: string; e: string; l: Locale; p: DoiPurpose; i?: string; x: number };
 
 const TTL_SECONDS = 7 * 24 * 3600;
 const DEV_SECRET = "dev-only-doi-secret-change-me";

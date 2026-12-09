@@ -1,12 +1,13 @@
 import type { ConsentRecord } from "@/lib/forms/consents";
 import type { FormType } from "@/lib/forms/schemas";
+import type { Locale } from "@/i18n/routing";
 
 /** Everything stored for one submission (05_FORMS_LEGAL_CRM.md §5). IP is deliberately NOT stored. */
 export type SubmissionRecord = {
   id: string;
   formType: FormType;
   submittedAt: string; // ISO, UTC
-  locale: "en" | "pl";
+  locale: Locale;
   source: "website";
   pageUrl?: string;
   attribution: {

@@ -13,6 +13,7 @@ import { TextField, ChoiceGroup, ConsentCheckbox, Honeypot, ErrorSummary } from 
 import { PrivacyNotice, SubmitButton, FormLevelError } from "./FormFooter";
 import { useFormSubmit } from "./useFormSubmit";
 import { useErrorSummary } from "./useErrorSummary";
+import type { Locale } from "@/i18n/routing";
 
 type In = z.input<typeof jellyListSchema>;
 type Out = z.output<typeof jellyListSchema>;
@@ -20,7 +21,7 @@ type Out = z.output<typeof jellyListSchema>;
 export function JellyListForm() {
   const t = useTranslations("forms");
   const tc = useTranslations("cta");
-  const locale = useLocale() as "en" | "pl";
+  const locale = useLocale() as Locale;
   const router = useRouter();
   const started = useRef(false);
   const {

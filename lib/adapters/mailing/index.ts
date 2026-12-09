@@ -1,12 +1,13 @@
 import "server-only";
 import nodemailer from "nodemailer";
 import { env } from "@/lib/server/env";
+import type { Locale } from "@/i18n/routing";
 
 export type DoiPurpose = "jelly_list" | "marketing";
 
 export type DoiEmail = {
   to: string;
-  locale: "en" | "pl";
+  locale: Locale;
   confirmUrl: string;
   subject: string;
   html: string;
@@ -32,7 +33,7 @@ export interface MailingAdapter {
   /** Any other transactional email (e.g. internal notification about a new submission). */
   sendEmail(mail: OutgoingEmail): Promise<void>;
   /** Called only AFTER double opt-in. Adds the contact to the right list(s); the ESP automation sends the Jelly Drop. */
-  subscribe(input: { email: string; locale: "en" | "pl"; purpose: DoiPurpose; interest?: string }): Promise<void>;
+  subscribe(input: { email: string; locale: Locale; purpose: DoiPurpose; interest?: string }): Promise<void>;
 }
 
 /** Development adapter: prints the confirmation link to the server console so the DOI flow can be tested locally. */

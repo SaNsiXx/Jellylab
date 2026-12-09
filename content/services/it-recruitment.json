@@ -101,5 +101,53 @@
         "a": "Terms, including the fee model and guarantee, are agreed individually before recruitment starts."
       }
     ]
+  },
+  "de": {
+    "navLabel": "IT-Recruiting",
+    "metaTitle": "IT-Recruiting – Entwickler finden und einstellen | Jelly Labs",
+    "metaDescription": "IT-Recruiting für Unternehmen: Wir finden und prüfen Softwareentwickler und IT-Spezialisten, die Sie direkt einstellen. Gründlicher Prozess, ehrliche Kommunikation.",
+    "eyebrow": "IT-RECRUITING",
+    "title": "IT-Recruiting, das mit dem Verständnis der Rolle beginnt",
+    "intro": "Sie möchten eine Fachkraft direkt bei sich einstellen? Wir übernehmen das Recruiting von Entwicklern und IT-Spezialisten von der Rollenbeschreibung bis zum Angebot, mit fachlicher Prüfung und ehrlicher Kommunikation mit den Kandidaten.",
+    "sections": [
+      {
+        "heading": "So läuft der Prozess",
+        "body": "Wir beginnen mit der Rolle: Aufgaben, Team, Technologien und dem, was gute Kandidaten wirklich zu einem Wechsel bewegt. Gemeinsam schärfen wir Profil und Konditionen.\n\nDann sprechen wir Kandidaten an, prüfen sie fachlich und kommunikativ und stellen Ihnen eine kurze Liste mit Begründung vor. Auch bei Angebot und Verhandlung unterstützen wir."
+      },
+      {
+        "heading": "Prüfung statt Lebenslauf-Weiterleitung",
+        "body": "Der Markt braucht keine weitere Lebenslauf-Weiterleitungsmaschine. Jede vorgestellte Person hat mit uns gesprochen, kennt den Kontext der Rolle und ist ernsthaft an Ihrem Angebot interessiert."
+      },
+      {
+        "heading": "Eine gute Candidate Experience",
+        "body": "Kandidaten erhalten vor Gesprächen Projektkontext, klare Informationen zu den Konditionen und Feedback nach jeder Stufe. Das prägt, wie Ihr Unternehmen wahrgenommen wird, auch bei Personen, die kein Angebot bekommen."
+      }
+    ],
+    "highlightsTitle": "Wen wir rekrutieren",
+    "highlights": [
+      "Backend- und Frontend-Entwickler,",
+      "DevOps- und Cloud-Engineers,",
+      "Tester und QA-Automation-Engineers,",
+      "Data- und KI-Spezialisten,",
+      "Tech Leads und Architekten."
+    ],
+    "faq": [
+      {
+        "q": "Was unterscheidet IT-Recruiting von Staff Augmentation?",
+        "a": "Beim Recruiting wird die Fachkraft direkt von Ihrem Unternehmen eingestellt. Bei Staff Augmentation arbeitet sie in Ihrem Team, hat ihren Vertrag aber mit uns."
+      },
+      {
+        "q": "Wie lange dauert es, einen Entwickler zu finden?",
+        "a": "Das hängt von Rolle, Seniorität und Konditionen ab. Einen realistischen Zeitplan legen wir nach dem ersten Gespräch über das Profil fest."
+      },
+      {
+        "q": "Rekrutieren Sie auch Fachkräfte in Polen für Unternehmen in DACH?",
+        "a": "Ja. Wir kennen den polnischen IT-Markt von innen und rekrutieren auch für Unternehmen, die in Polen ein Team aufbauen möchten."
+      },
+      {
+        "q": "Wie sind die Konditionen?",
+        "a": "Konditionen, einschließlich Honorarmodell und Garantie, vereinbaren wir individuell vor Beginn des Recruitings."
+      }
+    ]
   }
 }

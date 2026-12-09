@@ -11,7 +11,7 @@ const mdxBody = (label: string) =>
     options: { image: false, table: true, codeBlock: false },
   });
 
-function legal(locale: "en" | "pl", doc: "privacy" | "cookies", label: string) {
+function legal(locale: "en" | "pl" | "de", doc: "privacy" | "cookies", label: string) {
   return singleton({
     label,
     path: `content/legal/${locale}/${doc}`,
@@ -34,7 +34,15 @@ function legal(locale: "en" | "pl", doc: "privacy" | "cookies", label: string) {
   });
 }
 
-const textPair = (label: string) => fields.object({ en: fields.text({ label: "EN", validation: { length: { min: 1 } } }), pl: fields.text({ label: "PL", validation: { length: { min: 1 } } }) }, { label });
+const textPair = (label: string) =>
+  fields.object(
+    {
+      en: fields.text({ label: "EN", validation: { length: { min: 1 } } }),
+      pl: fields.text({ label: "PL", validation: { length: { min: 1 } } }),
+      de: fields.text({ label: "DE", description: "Optional. Empty = English text on the German site." }),
+    },
+    { label },
+  );
 
 const multi = (label: string, description?: string) => fields.text({ label, description, multiline: true, validation: { length: { min: 1 } } });
 const line = (label: string, description?: string) => fields.text({ label, description, validation: { length: { min: 1 } } });
@@ -69,6 +77,7 @@ export default config({
       Careers: ["careers"],
       "Legal — EN": ["privacyEn", "cookiesEn"],
       "Legal — PL": ["privacyPl", "cookiesPl"],
+      "Legal — DE": ["privacyDe", "cookiesDe"],
     },
   },
   collections: {
@@ -97,6 +106,7 @@ export default config({
         related: fields.array(fields.text({ label: "Page ID" }), { label: "Related pages (IDs)", itemLabel: (p) => p.value }),
         pl: serviceCopy("Polski"),
         en: serviceCopy("English"),
+        de: serviceCopy("Deutsch"),
       },
     }),
     // One JSON file per offer in content/careers/ → /careers and the "Applying for" chip on the candidate form.
@@ -116,6 +126,7 @@ export default config({
           {
             en: fields.text({ label: "EN", multiline: true, validation: { length: { min: 1 } } }),
             pl: fields.text({ label: "PL", multiline: true, validation: { length: { min: 1 } } }),
+            de: fields.text({ label: "DE", multiline: true, description: "Optional. Empty = English text on the German site." }),
           },
           { label: "Short description" },
         ),
@@ -163,5 +174,7 @@ export default config({
     cookiesEn: legal("en", "cookies", "Cookie Policy (EN)"),
     privacyPl: legal("pl", "privacy", "Polityka prywatności (PL)"),
     cookiesPl: legal("pl", "cookies", "Polityka cookies (PL)"),
+    privacyDe: legal("de", "privacy", "Datenschutzerklärung (DE)"),
+    cookiesDe: legal("de", "cookies", "Cookie-Richtlinie (DE)"),
   },
 });

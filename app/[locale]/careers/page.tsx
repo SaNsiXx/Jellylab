@@ -7,6 +7,7 @@ import { PageHero } from "@/components/ui/PageHero";
 import { ButtonLink } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { JsonLd } from "@/components/seo/JsonLd";
+import type { Locale } from "@/i18n/routing";
 
 // Re-read offers hourly so ones past "valid until" drop off without a redeploy (edits in /keystatic redeploy anyway).
 export const revalidate = 3600;
@@ -22,7 +23,7 @@ const EMPLOYMENT_TYPE: Record<JobOffer["contractType"], string | string[]> = {
 };
 
 /** schema.org JobPosting (Google for Jobs). Remote → TELECOMMUTE; hybrid/onsite → place from the location field. */
-function jobPosting(o: JobOffer, locale: "en" | "pl") {
+function jobPosting(o: JobOffer, locale: Locale) {
   const remoteOnly = o.workModel.length > 0 && o.workModel.every((m) => m === "remote");
   return {
     "@type": "JobPosting",

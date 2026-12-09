@@ -102,5 +102,53 @@
         "a": "Yes. Candidates always meet your team, and the decision is yours."
       }
     ]
+  },
+  "de": {
+    "navLabel": "React und Frontend-Entwickler",
+    "metaTitle": "React Entwickler und Frontend-Entwickler aus Polen | Jelly Labs",
+    "metaDescription": "Geprüfte Frontend-Entwickler aus Polen für Ihr Team: React, Next.js, Angular, Vue, TypeScript. Nearshoring in Ihrer Zeitzone.",
+    "eyebrow": "FRONTEND",
+    "title": "React und Frontend-Entwickler, die an die Nutzer denken",
+    "intro": "Die Oberfläche ist das Erste, was Ihre Kunden sehen. Wir stellen React-, Angular- und Vue-Entwickler, die soliden Code mit Blick auf Performance und Barrierefreiheit verbinden.",
+    "sections": [
+      {
+        "heading": "Woran unsere Frontend-Spezialisten arbeiten",
+        "body": "Entwicklung von Anwendungen mit React und Next.js, Angular und Vue, Komponentensysteme, Performance und Barrierefreiheit (WCAG) sowie API-Anbindung.\n\nAuch bei Migrationen helfen wir, etwa beim Update älterer Framework-Versionen oder beim Umstieg von JavaScript auf TypeScript."
+      },
+      {
+        "heading": "Wie wir Frontend-Entwickler prüfen",
+        "body": "Wir achten auf Anwendungsarchitektur, State Management, Tests, Performance und die Zusammenarbeit mit Design und Backend."
+      },
+      {
+        "heading": "So arbeiten wir",
+        "body": "Wir beginnen mit einem Gespräch über Projekt, Stack und das Team, in das die Person einsteigt. Sie erhalten eine kurze Liste geprüfter Kandidaten mit Begründung und bestätigter Verfügbarkeit, und nach dem Start bleiben wir mit beiden Seiten in Kontakt.\n\nDie Person kann Ihr Team per Staff Augmentation verstärken oder Teil eines dedizierten Teams werden."
+      }
+    ],
+    "highlightsTitle": "Typische Technologien",
+    "highlights": [
+      "React, Next.js, TypeScript,",
+      "Angular, RxJS, Vue, Nuxt,",
+      "Tailwind, Designsysteme, Storybook,",
+      "Tests: Jest, Playwright, Cypress,",
+      "Barrierefreiheit und Core Web Vitals."
+    ],
+    "faq": [
+      {
+        "q": "React oder Angular?",
+        "a": "Wir stellen Spezialisten für beide sowie für Vue, passend zu Technologie und Architektur Ihrer Anwendung."
+      },
+      {
+        "q": "Achten Ihre Frontend-Entwickler auf SEO und Performance?",
+        "a": "Ja. Wo es darauf ankommt, suchen wir Personen mit Erfahrung in Next.js, Server-Side Rendering und Core Web Vitals."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
+      }
+    ]
   }
 }

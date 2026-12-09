@@ -24,7 +24,7 @@ await scan("lib/legal/entity.ts", /:\s*PLACEHOLDER,/, "legal entity value is a p
 await scan("lib/forms/consents.ts", /DRAFT-\d+"/, "consent version still DRAFT");
 await scan("lib/analytics/consent.ts", /DRAFT-\d+"/, "cookie consent policy version still DRAFT");
 // 3. Legal documents
-for (const locale of ["en", "pl"]) {
+for (const locale of ["en", "pl", "de"]) {
   for (const f of await readdir(path.join(root, "content/legal", locale))) {
     const rel = `content/legal/${locale}/${f}`;
     const txt = await readFile(path.join(root, rel), "utf8");

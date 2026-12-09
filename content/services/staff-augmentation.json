@@ -73,6 +73,10 @@
         "body": "We start with context: technology, team maturity, ways of working and what should change once the new person joins. Only then do we search.\n\nEvery candidate is verified technically and for communication. You get a short list with the reasons each person fits and confirmed current availability, not a pile of random CVs."
       },
       {
+        "heading": "Why nearshore to Poland",
+        "body": "Poland sits in Central European Time, so teams in Germany, Austria, Switzerland, the Benelux and the Nordics share the working day, and the UK and Ireland are only an hour away. Stand-ups, reviews and releases happen together, and an in-person visit is a short flight.\n\nAs a company in the EU we work under EU law and the GDPR, with English as the usual working language."
+      },
+      {
         "heading": "Accountability after the start",
         "body": "Our job does not end at introducing a candidate. We stay in touch with you and the specialist throughout, act on early signals before they become problems, and help when the team needs to scale."
       }
@@ -101,6 +105,62 @@
       {
         "q": "Can I talk to a candidate before deciding?",
         "a": "Yes. Candidates always meet your team before any decision, and the decision is yours."
+      }
+    ]
+  },
+  "de": {
+    "navLabel": "IT Staff Augmentation",
+    "metaTitle": "IT-Fachkräfte aus Polen – IT Staff Augmentation | Jelly Labs",
+    "metaDescription": "IT Staff Augmentation aus Polen: geprüfte Softwareentwickler verstärken Ihr Team in DACH. Gleiche Zeitzone, EU-Verträge, vom Einzelnen bis zum Team.",
+    "eyebrow": "STAFF AUGMENTATION",
+    "title": "IT-Fachkräfte aus Polen, die Teil Ihres Teams werden",
+    "intro": "Sie brauchen jetzt Verstärkung, aber eine Festanstellung dauert Monate? Mit IT Staff Augmentation stellen wir geprüfte Entwicklerinnen und Entwickler aus Polen, die in Ihren Tools, Prozessen und im Rhythmus Ihres Teams arbeiten.",
+    "sections": [
+      {
+        "heading": "Was ist IT Staff Augmentation?",
+        "body": "Bei Staff Augmentation (auch Teamerweiterung oder Nearshoring von Fachkräften) erweitern Sie Ihr eigenes Team um externe Spezialisten. Sie führen das Projekt und setzen die Prioritäten; wir finden, prüfen und betreuen die passende Person.\n\nDas passt, wenn eine Kompetenz fehlt, das Backlog wächst, ein neues Projekt startet oder jemand das Team verlässt und Sie nicht auf eine komplette Rekrutierung warten können."
+      },
+      {
+        "heading": "Wie wir Spezialisten auswählen",
+        "body": "Wir beginnen mit dem Kontext: Technologie, Reifegrad des Teams, Arbeitsweise und was sich durch die neue Person ändern soll. Erst dann suchen wir.\n\nJede Person wird fachlich und kommunikativ geprüft. Sie erhalten eine kurze Liste mit Begründung und bestätigter Verfügbarkeit, keinen Stapel zufälliger Lebensläufe."
+      },
+      {
+        "heading": "Warum Polen für Teams in DACH",
+        "body": "Polen liegt in derselben Zeitzone wie Deutschland, Österreich und die Schweiz. Meetings, Daily Stand-ups und Releases laufen im gemeinsamen Arbeitstag, und für ein persönliches Treffen ist man in wenigen Flugstunden vor Ort.\n\nAls Unternehmen in der EU arbeiten wir nach EU-Recht und DSGVO. Arbeitssprache ist in der Regel Englisch; sind Deutschkenntnisse erforderlich, berücksichtigen wir das bei der Auswahl."
+      },
+      {
+        "heading": "Verantwortung nach dem Start",
+        "body": "Unsere Arbeit endet nicht mit der Vorstellung. Wir bleiben während der gesamten Zusammenarbeit mit Ihnen und der Fachkraft in Kontakt, greifen frühe Signale auf und unterstützen, wenn das Team wachsen soll."
+      }
+    ],
+    "highlightsTitle": "Wann sich Staff Augmentation lohnt",
+    "highlights": [
+      "kurzfristiger Mehrbedarf oder ein vorgezogener Termin,",
+      "eine schwer zu findende Kompetenz fehlt im Team,",
+      "langfristige Teamerweiterung,",
+      "Ersatz für jemanden, der das Team verlässt,",
+      "Projektstart, bevor eine Festanstellung abgeschlossen ist."
+    ],
+    "faq": [
+      {
+        "q": "Was unterscheidet Staff Augmentation von einem Softwarehaus?",
+        "a": "Beim Softwarehaus geben Sie das ganze Projekt ab. Bei Staff Augmentation arbeitet die Fachkraft in Ihrem Team, und Sie behalten die Kontrolle über Produkt, Prioritäten und Code."
+      },
+      {
+        "q": "Wie lange kann ich eine Fachkraft einsetzen?",
+        "a": "Von wenigen Monaten bis zu mehrjährigen Kooperationen. Laufzeit und Beendigung vereinbaren wir vor dem Start."
+      },
+      {
+        "q": "Kann ich mit Kandidaten vor der Entscheidung sprechen?",
+        "a": "Ja. Kandidaten lernen Ihr Team immer vorher kennen, und die Entscheidung liegt bei Ihnen."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
       }
     ]
   }

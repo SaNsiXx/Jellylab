@@ -11,6 +11,7 @@ import { AnalyticsScripts } from "@/components/consent/AnalyticsScripts";
 import { MicroInteractions } from "@/components/ui/MicroInteractions";
 import "../globals.css";
 import { toLocale } from "@/i18n/locale";
+import { ogLocale } from "@/lib/seo";
 
 // next/font self-hosts at build time: no requests to Google from the visitor's browser (GDPR).
 const display = Space_Grotesk({
@@ -44,7 +45,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Pr
     title: { default: t("homeTitle"), template: `%s — ${t("siteName")}` },
     description: t("homeDescription"),
     applicationName: t("siteName"),
-    openGraph: { siteName: t("siteName"), type: "website", locale: locale === "pl" ? "pl_PL" : "en_GB" },
+    openGraph: { siteName: t("siteName"), type: "website", ...ogLocale(locale) },
     twitter: { card: "summary_large_image" },
   };
 }

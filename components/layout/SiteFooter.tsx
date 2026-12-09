@@ -21,6 +21,7 @@ export async function SiteFooter() {
   const legal = [
     { href: routes.privacy, label: t("footer.legal.privacy") },
     { href: routes.cookies, label: t("footer.legal.cookies") },
+    { href: routes.legalNotice, label: t("footer.legal.legalNotice") },
   ];
   const { companyLegalName, registeredAddress, companyRegisterId, taxId, contactEmail, contactEmailSecondary, linkedinUrl } = legalEntity;
   const companyLine = [companyLegalName, registeredAddress, companyRegisterId, taxId];

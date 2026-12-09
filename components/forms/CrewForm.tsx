@@ -12,6 +12,7 @@ import { TextField, TextArea, ChoiceGroup, ConsentCheckbox, Honeypot, ErrorSumma
 import { PrivacyNotice, SubmitButton, FormLevelError } from "./FormFooter";
 import { useFormSubmit } from "./useFormSubmit";
 import { useErrorSummary } from "./useErrorSummary";
+import type { Locale } from "@/i18n/routing";
 
 type In = z.input<typeof crewSchema>;
 type Out = z.output<typeof crewSchema>;
@@ -20,7 +21,7 @@ type Out = z.output<typeof crewSchema>;
 export function CrewForm() {
   const t = useTranslations("forms");
   const tc = useTranslations("cta");
-  const locale = useLocale() as "en" | "pl";
+  const locale = useLocale() as Locale;
   const [done, setDone] = useState<{ doi: boolean } | null>(null);
   const {
     register,

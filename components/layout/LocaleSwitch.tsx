@@ -5,6 +5,9 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { track } from "@/lib/analytics/track";
 
+// Screen-reader label for each target language, written in that language.
+const SWITCH_TO: Record<string, string> = { en: "Switch to English", pl: "Przełącz na polski", de: "Auf Deutsch umschalten" };
+
 export function LocaleSwitch({ size = "sm", onSwitch }: { size?: "sm" | "lg"; onSwitch?: () => void }) {
   const current = useLocale();
   const pathname = usePathname();
@@ -33,7 +36,7 @@ export function LocaleSwitch({ size = "sm", onSwitch }: { size?: "sm" | "lg"; on
                 }`}
               >
                 {locale}
-                {!active && <span className="sr-only"> — {t("switchTo")}</span>}
+                {!active && <span className="sr-only"> — {SWITCH_TO[locale] ?? t("switchTo")}</span>}
               </Link>
             </li>
           );

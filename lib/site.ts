@@ -15,6 +15,7 @@ export const routes = {
   contact: "/contact",
   privacy: "/privacy",
   cookies: "/cookies",
+  legalNotice: "/legal-notice",
 } as const;
 
 /** Service / technology landing page (content/services/<id>.json). */

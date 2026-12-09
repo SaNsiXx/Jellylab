@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { routing } from "@/i18n/routing";
+import { routing, type Locale } from "@/i18n/routing";
 import { toLocale } from "@/i18n/locale";
 import { Link } from "@/i18n/navigation";
-import { alternatesFor, absoluteUrl, localizedPath, ogImage } from "@/lib/seo";
+import { alternatesFor, absoluteUrl, localizedPath, ogImage, ogLocale } from "@/lib/seo";
 import { crewHref, routes, serviceHref } from "@/lib/site";
 import { getService, listServices } from "@/lib/content/services";
 import { PageHero } from "@/components/ui/PageHero";
@@ -14,6 +14,9 @@ import { Reveal } from "@/components/ui/Reveal";
 import { NeonHeadline } from "@/components/ui/NeonHeadline";
 import { FinalCTA } from "@/components/home/Sections";
 import { JsonLd } from "@/components/seo/JsonLd";
+
+// Markets each language version targets (schema.org areaServed).
+const AREA_SERVED: Record<Locale, string[]> = { pl: ["PL"], de: ["DE", "AT", "CH"], en: ["PL", "DE", "AT", "CH", "GB", "NL", "SE", "DK", "NO", "FI", "IE", "BE", "FR"] };
 
 // Only pages that exist in content/services are built; anything else is a 404.
 export const dynamicParams = false;
@@ -38,8 +41,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/services
       title: c.metaTitle,
       description: c.metaDescription,
       url: localizedPath(locale, path),
-      locale: locale === "pl" ? "pl_PL" : "en_GB",
-      alternateLocale: locale === "pl" ? ["en_GB"] : ["pl_PL"],
+      ...ogLocale(locale),
       images: [ogImage(c.title, c.eyebrow)],
     },
     twitter: { card: "summary_large_image", title: c.metaTitle, description: c.metaDescription, images: [ogImage(c.title, c.eyebrow).url] },
@@ -160,7 +162,7 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
               name: c.title,
               description: c.metaDescription,
               serviceType: c.navLabel,
-              areaServed: { "@type": "Country", name: "PL" },
+              areaServed: AREA_SERVED[locale].map((name) => ({ "@type": "Country", name })),
               provider: { "@type": "Organization", name: "Jelly Labs", url: absoluteUrl("/") },
               url,
             },

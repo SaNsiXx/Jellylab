@@ -5,10 +5,11 @@ import { Link } from "@/i18n/navigation";
 import { routes } from "@/lib/site";
 import { controllerWithAddress } from "@/lib/forms/consents";
 import { buttonClass, Arrow } from "@/components/ui/Button";
+import type { Locale } from "@/i18n/routing";
 
 export function PrivacyNotice() {
   const t = useTranslations("forms.consents");
-  const locale = useLocale() as "en" | "pl";
+  const locale = useLocale() as Locale;
   return (
     <p className="text-xs leading-relaxed text-muted">
       {t("notice", { controller: controllerWithAddress(locale) })}{" "}

@@ -1,6 +1,7 @@
 // Shared Zod schemas — the SAME schema validates in the browser (React Hook Form) and on the server
 // (app/api/forms/[type]/route.ts). Error messages are i18n keys under forms.errors.*.
 import { z } from "zod";
+import { routing } from "@/i18n/routing";
 
 export const NEEDS = ["frontend", "backend", "devops_cloud", "data_ai", "qa", "ecommerce", "dedicated_team", "not_sure"] as const;
 export const TIMELINE = ["immediately", "2_4_weeks", "1_3_months", "exploring"] as const;
@@ -120,7 +121,7 @@ export const attributionSchema = z
   .partial();
 
 export const metaSchema = z.object({
-  locale: z.enum(["en", "pl"]),
+  locale: z.enum(routing.locales),
   startedAt: z.number().int().nonnegative(),
   website: z.string().max(200).optional(), // honeypot — must stay empty
   attribution: attributionSchema.optional(),

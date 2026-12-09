@@ -102,5 +102,53 @@
         "a": "Yes. Candidates always meet your team, and the decision is yours."
       }
     ]
+  },
+  "de": {
+    "navLabel": ".NET Entwickler",
+    "metaTitle": ".NET Entwickler aus Polen – C#, ASP.NET Core | Jelly Labs",
+    "metaDescription": "Geprüfte .NET- und C#-Entwickler aus Polen für Ihr Team: ASP.NET Core, Azure, Microservices, Modernisierung. Nearshoring in Ihrer Zeitzone.",
+    "eyebrow": ".NET / C#",
+    "title": ".NET Entwickler, die mehr können als C#-Syntax",
+    "intro": "Sie suchen einen .NET Entwickler für eine Business-Anwendung, APIs oder die Migration eines Altsystems? Wir stellen geprüfte .NET- und C#-Spezialisten aus Polen, von Mid-Level bis Architekt.",
+    "sections": [
+      {
+        "heading": "Woran unsere .NET-Spezialisten arbeiten",
+        "body": "Entwicklung und Weiterentwicklung von Anwendungen mit ASP.NET Core, API- und Microservice-Design, Systemintegrationen sowie Arbeit mit SQL Server und PostgreSQL.\n\nHäufig unterstützen wir auch Modernisierungen: die Migration von .NET Framework auf modernes .NET, den Umzug nach Azure und das Aufräumen von Architekturen, die schneller gewachsen sind als geplant."
+      },
+      {
+        "heading": "Wie wir .NET Entwickler prüfen",
+        "body": "Wir prüfen mehr als C#- und Framework-Wissen: Designansatz, Tests und den Umgang mit bestehendem Code. Wir sprechen über reale Projekte, nicht über Lehrbuchdefinitionen."
+      },
+      {
+        "heading": "So arbeiten wir",
+        "body": "Wir beginnen mit einem Gespräch über Projekt, Stack und das Team, in das die Person einsteigt. Sie erhalten eine kurze Liste geprüfter Kandidaten mit Begründung und bestätigter Verfügbarkeit, und nach dem Start bleiben wir mit beiden Seiten in Kontakt.\n\nDie Person kann Ihr Team per Staff Augmentation verstärken oder Teil eines dedizierten Teams werden."
+      }
+    ],
+    "highlightsTitle": "Typische Technologien",
+    "highlights": [
+      "C#, .NET, ASP.NET Core, Entity Framework,",
+      "Azure, AWS, Docker, Kubernetes,",
+      "SQL Server, PostgreSQL, Redis,",
+      "Microservices, Queues, Integrationen,",
+      "Blazor sowie React / Angular im Frontend."
+    ],
+    "faq": [
+      {
+        "q": "Stellen Sie .NET Entwickler für Migrationen von .NET Framework?",
+        "a": "Ja, das ist ein häufiger Fall. Wir suchen dann Personen, die ähnliche Migrationen bereits umgesetzt haben und sie in Etappen planen können."
+      },
+      {
+        "q": "Welche Seniorität haben Ihre .NET Entwickler?",
+        "a": "Von Mid-Level und Senior bis zu Tech Leads und Architekten, passend zu Aufgabe und Team."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
+      }
+    ]
   }
 }

@@ -8,6 +8,9 @@ export const legalEntity = {
   registeredAddress: "ul. Zygmunta Augusta 29/2, 34-600 Limanowa, Polska",
   taxId: "NIP 7372261002",
   regon: "REGON 545806942",
+  krsNumber: "0001268658",
+  // Management board member's name for the legal notice (Impressum). Optional: without it the page names the role only.
+  managingDirector: "",
   companyRegisterId: "KRS 0001268658",
   contactEmail: "office@jellylabs.tech", // main contact + data protection matters
   contactEmailSecondary: "malgorzata@jellylabs.tech",

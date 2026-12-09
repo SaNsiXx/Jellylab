@@ -72,6 +72,10 @@
         "body": "We start with goals and constraints: scope, deadlines, technology and how much you want to manage yourself. Then we propose the roles and the line-up.\n\nEach person is verified individually, and the line-up is chosen so skills complement each other. The team can work in your processes or with our tech lead."
       },
       {
+        "heading": "Why nearshore to Poland",
+        "body": "Poland sits in Central European Time, so teams in Germany, Austria, Switzerland, the Benelux and the Nordics share the working day, and the UK and Ireland are only an hour away. Stand-ups, reviews and releases happen together, and an in-person visit is a short flight.\n\nAs a company in the EU we work under EU law and the GDPR, with English as the usual working language."
+      },
+      {
         "heading": "A scale that adapts",
         "body": "A team is not fixed forever. We add roles when the project speeds up and shrink the line-up when it moves into maintenance, without starting over."
       }
@@ -100,6 +104,62 @@
       {
         "q": "How is this different from staff augmentation?",
         "a": "Staff augmentation adds individuals to an existing team. A dedicated team is a complete, matched unit working towards a shared goal."
+      }
+    ]
+  },
+  "de": {
+    "navLabel": "Dedizierte Entwicklerteams",
+    "metaTitle": "Dediziertes Entwicklerteam aus Polen – Nearshoring | Jelly Labs",
+    "metaDescription": "Ein dediziertes Entwicklerteam aus Polen für Ihr Projekt: Entwickler, QA, DevOps und Tech Lead. Nearshoring für DACH mit klarer Verantwortung.",
+    "eyebrow": "DEDIZIERTE TEAMS",
+    "title": "Ein dediziertes Entwicklerteam, zusammengestellt für Ihr Projekt",
+    "intro": "Wenn eine Person nicht reicht, stellen wir ein Team zusammen: Entwickler, Tester, DevOps und einen Tech Lead, die gemeinsam an Ihrem Produkt arbeiten und mit Ihrem Bedarf wachsen oder schrumpfen.",
+    "sections": [
+      {
+        "heading": "Wann ein dediziertes Team sinnvoll ist",
+        "body": "Ein dediziertes Team passt, wenn Sie ein neues Produkt oder Modul starten, ein System von einem anderen Dienstleister übernehmen oder mehrere Rollen gleichzeitig brauchen, ohne Zeit für einen Teamaufbau von null.\n\nAnders als einzelne Spezialisten arbeitet das Team von Anfang an als Einheit: mit vereinbarter Arbeitsweise, klaren Verantwortlichkeiten und einem Ansprechpartner."
+      },
+      {
+        "heading": "Wie wir das Team zusammenstellen",
+        "body": "Wir starten mit Zielen und Rahmenbedingungen: Umfang, Termine, Technologie und wie viel Sie selbst steuern möchten. Daraus schlagen wir Rollen und Besetzung vor.\n\nJede Person wird einzeln geprüft, und die Besetzung wird so gewählt, dass sich die Kompetenzen ergänzen. Das Team arbeitet in Ihren Prozessen oder mit unserem Tech Lead."
+      },
+      {
+        "heading": "Warum Polen für Teams in DACH",
+        "body": "Polen liegt in derselben Zeitzone wie Deutschland, Österreich und die Schweiz. Meetings, Daily Stand-ups und Releases laufen im gemeinsamen Arbeitstag, und für ein persönliches Treffen ist man in wenigen Flugstunden vor Ort.\n\nAls Unternehmen in der EU arbeiten wir nach EU-Recht und DSGVO. Arbeitssprache ist in der Regel Englisch; sind Deutschkenntnisse erforderlich, berücksichtigen wir das bei der Auswahl."
+      },
+      {
+        "heading": "Eine Teamgröße, die sich anpasst",
+        "body": "Ein Team ist nicht für immer festgelegt. Wir ergänzen Rollen, wenn das Projekt Fahrt aufnimmt, und verkleinern die Besetzung in der Wartungsphase, ohne von vorn zu beginnen."
+      }
+    ],
+    "highlightsTitle": "Was Sie bekommen",
+    "highlights": [
+      "ein Team, das zum Ziel passt, nicht zu den gerade Verfügbaren,",
+      "sich ergänzende Rollen: Dev, QA, DevOps, Lead,",
+      "einen Ansprechpartner auf unserer Seite,",
+      "flexible Anpassung der Besetzung,",
+      "Transparenz: Sie wissen, wer woran arbeitet."
+    ],
+    "faq": [
+      {
+        "q": "Wie groß kann das Team sein?",
+        "a": "Von zwei, drei Personen bis zu größeren Besetzungen. Die Größe hängt von Umfang und gewünschtem Tempo ab."
+      },
+      {
+        "q": "Wer führt das Team?",
+        "a": "Das entscheiden Sie. Das Team kann unter Ihrem Product Owner und in Ihren Prozessen arbeiten oder mit einem Tech Lead, den wir stellen."
+      },
+      {
+        "q": "Kann das Team ein Projekt von einem anderen Dienstleister übernehmen?",
+        "a": "Ja. Wir beginnen dann mit einer Prüfung von Code, Dokumentation und Umgebungen, damit die Übergabe sicher ist."
+      },
+      {
+        "q": "Sprechen die Spezialisten Deutsch?",
+        "a": "Arbeitssprache ist in der Regel Englisch. Wenn Deutschkenntnisse für die Rolle wichtig sind, berücksichtigen wir das bei der Suche und sagen Ihnen ehrlich, wie realistisch das ist."
+      },
+      {
+        "q": "Wie wird abgerechnet?",
+        "a": "Das Kooperations- und Abrechnungsmodell vereinbaren wir individuell und transparent vor dem Start."
       }
     ]
   }
