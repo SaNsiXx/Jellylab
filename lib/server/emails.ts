@@ -37,6 +37,39 @@ const FORM_LABEL: Record<SubmissionRecord["formType"], string> = {
   candidate: "Kandydat — Jelly Crew",
 };
 
+// Polish labels for the internal notification table (unknown keys fall back to the raw key).
+const LABEL: Record<string, string> = {
+  message: "Wiadomość",
+  whoYouNeed: "Kogo potrzebują",
+  needs: "Obszary",
+  timeline: "Termin",
+  interest: "Zainteresowanie",
+  preferredContact: "Preferowany kontakt",
+  location: "Lokalizacja",
+  linkedin: "LinkedIn",
+  mainRole: "Główna rola",
+  seniority: "Seniority",
+  english: "Angielski",
+  availability: "Dostępność",
+  rate: "Oczekiwana stawka",
+  contractType: "Model współpracy",
+  offerId: "Oferta",
+  hasCv: "Dołączone CV",
+  utmSource: "UTM źródło",
+  utmMedium: "UTM medium",
+  utmCampaign: "UTM kampania",
+  utmContent: "UTM treść",
+  utmTerm: "UTM fraza",
+  referrer: "Skąd przyszedł (referrer)",
+  landingPage: "Pierwsza odwiedzona strona",
+  firstSeenAt: "Pierwsza wizyta",
+  marketingEmail: "e-mail marketingowy",
+  phone: "kontakt telefoniczny",
+  recruitment: "rekrutacja",
+  futureOffers: "przyszłe oferty",
+};
+const label = (k: string) => LABEL[k] ?? k;
+
 const show = (v: unknown) => (Array.isArray(v) ? v.join(", ") : typeof v === "boolean" ? (v ? "tak" : "nie") : String(v ?? ""));
 
 /** Internal notification to the Jelly Labs inbox (plain table, Reply-To = the person who submitted). */
@@ -47,12 +80,12 @@ export function buildSubmissionNotification(to: string, r: SubmissionRecord, att
     ["Telefon", r.person.phone ?? ""],
     ["Firma", r.person.company ?? ""],
     ["Stanowisko", r.person.role ?? ""],
-    ...Object.entries(r.data).map(([k, v]): [string, string] => [k, show(v)]),
-    ...r.consents.map((c): [string, string] => [`zgoda: ${c.key}`, c.granted ? "TAK" : "nie"]),
+    ...Object.entries(r.data).map(([k, v]): [string, string] => [label(k), show(v)]),
+    ...r.consents.map((c): [string, string] => [`Zgoda: ${label(c.key)}`, c.granted ? "TAK" : "nie"]),
     ["CV", attachments?.length ? "w załączniku" : (r.cvRef ?? "")],
     ["Język strony", r.locale.toUpperCase()],
     ["Strona", r.pageUrl ?? ""],
-    ...Object.entries(r.attribution).map(([k, v]): [string, string] => [k, show(v)]),
+    ...Object.entries(r.attribution).map(([k, v]): [string, string] => [label(k), show(v)]),
     ["Darmowa domena e-mail", r.flags.freeEmailDomain ? "tak" : "nie"],
     ["ID zgłoszenia", r.id],
     ["Wysłano", r.submittedAt],
