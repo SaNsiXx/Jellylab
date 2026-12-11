@@ -606,6 +606,7 @@
     "contact": "Contact",
     "responsible": "Responsible for content",
     "disputeTitle": "Consumer dispute resolution",
-    "disputeBody": "Our services are aimed at businesses. We are neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board."
+    "disputeBody": "Our services are aimed at businesses. We are neither obliged nor willing to take part in dispute resolution proceedings before a consumer arbitration board.",
+    "presidentTitle": "President of the Management Board, authorised to act alone"
   }
 }

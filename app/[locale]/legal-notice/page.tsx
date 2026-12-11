@@ -21,7 +21,7 @@ export default async function LegalNoticePage({ params }: PageProps<"/[locale]/l
 
   const rows: [string, React.ReactNode][] = [
     [t("provider"), <>{e.companyLegalName} (Jelly Labs)<br />{address}</>],
-    [t("representedBy"), e.managingDirector ? `${e.managingDirector} — ${t("representedValue")}` : t("representedValue")],
+    [t("representedBy"), e.managingDirector ? `${e.managingDirector}, ${t("presidentTitle")}` : t("representedValue")],
     [t("register"), t("registerValue", { krs: e.krsNumber })],
     [t("taxIds"), `${e.taxId} · ${e.regon}`],
     [t("capital"), t("capitalValue")],
